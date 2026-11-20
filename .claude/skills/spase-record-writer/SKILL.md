@@ -282,8 +282,8 @@ actually applies.
 <?xml version='1.0' encoding='UTF-8'?>
 <Spase xmlns="http://www.spase-group.org/data/schema"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-       xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.7.1.xsd">
-  <Version>2.7.1</Version>
+       xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+  <Version>2.8.0</Version>
   <Person>
     <ResourceID>spase://SMWG/Person/Francis.G.Eparvier</ResourceID>
     <NamingAuthority>SMWG</NamingAuthority>
@@ -297,7 +297,7 @@ actually applies.
 </Spase>
 ```
 
-Full 2.7.1 `Person` sequence, for placing inserts:
+Full 2.8.0 `Person` sequence (unchanged since 2.7.1), for placing inserts:
 
 ```
 ResourceID, NamingAuthority, ResourceType, ReleaseDate, PersonName,
@@ -372,7 +372,7 @@ in this order:
    than "Affiliation ...", because the Note now mentions two organisations and
    the reader must not have to guess which one has the evidence behind it.
 
-Paragraphs are separated by a blank line, which is what SPASE 2.7.1 section 3.4
+Paragraphs are separated by a blank line, which is what SPASE section 3.4 (2.7.1 and later)
 treats as a break — a single newline renders as one run-on paragraph.
 
 When the replaced value carried a person status, log `ORG STATUS` as well — the
@@ -416,7 +416,7 @@ preferred over duplicate Contact blocks for the same person.
 
 ### Role vocabulary — check legality before ordering
 
-`Role` is a **closed enumeration** in SPASE 2.7.1. These are the only legal
+`Role` is a **closed enumeration** in SPASE 2.8.0 (unchanged since 2.7.1). These are the only legal
 values:
 
 ```
@@ -536,7 +536,7 @@ with the role it supports, **ordered by the same role precedence as the `Role`
 elements above them**, and **as a SPASE list item on its own line** — a run-on string carrying two
 or three justifications is unreadable in a diff or a rendered record. Single-entry Notes stay on one line.
 
-**Use the SPASE text mark-up, not bare newlines.** Section 3.4 of the 2.7.1 spec
+**Use the SPASE text mark-up, not bare newlines.** Section 3.4 of the spec (2.7.1 and later)
 defines how a viewer interprets Note text, and a lone newline is not a break —
 which is why plain indented continuation lines render as one run-on paragraph.
 What a viewer does recognise is a list item: a line beginning `* `.
@@ -632,42 +632,65 @@ log names it (`already in the record as http://…`). The existing entry is kept
 curated, even if its Name or Description is wrong; that is a curator item, not
 something to replace.
 
-### Step 8 — Correct schemaLocation
+### Step 8 — Set SPASE Version 2.8.0
 
-Records commonly declare `<Version>2.7.1</Version>` while pointing
-`xsi:schemaLocation` at a much older XSD. That inconsistency matters here because
-`Author`, `InstrumentScientist`, `ORCIdentifier` and `RORIdentifier` do not exist
-in those older schemas — writing them against a stale schemaLocation produces a
-record that cannot validate.
-
-Set both, on every file you touch, Person records included:
+The writer targets **SPASE 2.8.0** (released 2026-11-12). Every record you touch,
+Person records included, gets both:
 
 ```
-<Version>2.7.1</Version>
-xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.7.1.xsd"
+<Version>2.8.0</Version>
+xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd"
 ```
 
-Describe this in the RevisionEvent as a *correction* — the declared Version
-already said 2.7.1, so the edit makes the file internally consistent.
+This matters for two reasons. Records commonly point `xsi:schemaLocation` at a
+much older XSD than the Version they declare, and `Author`,
+`InstrumentScientist`, `ORCIdentifier` and `RORIdentifier` do not exist in those
+older schemas, so writing them against a stale schemaLocation produces a record
+that cannot validate. And SMWG asks that every record worked on from now on use
+2.8.0.
 
-**Never lower a Version.** A record that already declares a newer Version
-(2.7.2, say) keeps its Version and schemaLocation exactly as they are: a newer
-schema already holds every element the writer adds, and rewriting it to 2.7.1
-would be a silent downgrade that still validates, so nobody would notice it. Log it
-as `VERSION KEPT`. If the target record itself is the newer one, the
-RevisionEvent note leaves out the schemaLocation clause, since nothing was
-corrected.
+Raising a 2.7.x record to 2.8.0 changes nothing else in it: 2.7.2 and 2.8.0 only
+add optional elements (`PlainLanguageDescription` in ResourceHeader; `Keyword`
+and `LaunchDate` in Observatory; `ObservedRegion`, `MeasurementType` and
+`Keyword` in Instrument), new enumeration values, and definitions. The Role and
+InstrumentType lists and the Person element order are unchanged since 2.7.1.
+
+The RevisionEvent says what was done: "updated to SPASE 2.8.0 (Version and
+schemaLocation)" when the Version was raised, "corrected schemaLocation to match
+the declared SPASE Version" when only the schemaLocation was wrong, and nothing
+when the record already had both.
+
+**State the record's authority and type.** If the target record has no
+`NamingAuthority` or `ResourceType`, add them right after its `ResourceID`, where
+the schema places them. Both are optional in 2.8.0, but older records often lack
+them, and each value comes from the record itself: the authority from the
+ResourceID (`spase://SMWG/...` gives `SMWG`), the type from the resource element
+(`<Instrument>` gives `Instrument`). The log says `IDENTITY`, and the
+RevisionEvent ends "added NamingAuthority and ResourceType". Person records the
+writer touches already get both.
+
+**Never lower a Version.** A record that already declares a newer Version keeps
+its Version and schemaLocation exactly as they are: a newer schema already holds
+every element the writer adds, and rewriting it would be a silent downgrade that
+still validates, so nobody would notice it. Log it as `VERSION KEPT`. If the
+target record itself is the newer one, the RevisionEvent note leaves out the
+version clause, since nothing was changed.
 
 ### Step 9 — RevisionEvent and ReleaseDate
 
-Append a `RevisionEvent` to the target record's existing `RevisionHistory`,
-matching the registry's house style (a short note, ending with curator initials),
-and update the `ResourceHeader` `ReleaseDate` to the same timestamp.
+Append a `RevisionEvent` to the target record's `RevisionHistory`, matching the
+registry's house style (a short note, ending with curator initials), and update
+the `ResourceHeader` `ReleaseDate` to the same timestamp.
+
+If the record has no `RevisionHistory` (it is optional in SPASE, and many older
+records lack one), create it, right after the ResourceHeader's `ReleaseDate`
+where the schema places it, holding this one event. Every edit the writer makes
+is recorded in the record itself; the log says `REVISION ... created one`.
 
 ```xml
 <RevisionEvent>
   <ReleaseDate>2026-08-02T21:09:10Z</ReleaseDate>
-  <Note>Added mission Contacts with Author and qualifying roles derived from mission literature and instrument records; corrected schemaLocation to match the declared SPASE Version. DS</Note>
+  <Note>Added mission Contacts with Author and qualifying roles derived from mission literature and instrument records; updated to SPASE 2.8.0 (Version and schemaLocation). DS</Note>
 </RevisionEvent>
 ```
 
@@ -677,7 +700,7 @@ The RevisionEvent documents this edit, so it is where the provenance of the edit
 belongs. Append a link to the candidate and enrichment files that produced it:
 
 ```
-... corrected schemaLocation to match the declared SPASE Version. Candidate and
+... updated to SPASE 2.8.0 (Version and schemaLocation). Candidate and
 enrichment files: https://github.com/<owner>/<repo>/tree/62b74df/spase_records/SOHO. DS
 ```
 
@@ -730,8 +753,8 @@ Then stage everything together:
 
 ```bash
 git add <target record> Person/
-git commit -m "GOES 16: add mission Contacts with Author and qualifying roles"
-git push --force-with-lease -u origin author-enrichment-goes-16
+git commit -m "SMWG GOES 16: add mission Contacts with Author and qualifying roles"
+git push --force-with-lease -u origin author-enrichment-smwg-goes-16
 ```
 
 Person records and the target record **must** be in the same commit. A commit
@@ -756,7 +779,7 @@ directly only when debugging.
 
 ```bash
 python3 scripts/run_pipeline.py --repo ~/SMWG \
-    --input spase_records/GOES_16/author_candidates_enriched.json \
+    --input spase_records/SMWG_GOES_16/author_candidates_enriched.json \
     --initials DS
 ```
 

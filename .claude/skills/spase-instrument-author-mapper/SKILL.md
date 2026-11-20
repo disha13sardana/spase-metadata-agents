@@ -29,8 +29,12 @@ instruments, in one pull request.
                                                          -> the one pull request
 ```
 
-`<obs>` is the Observatory's ResourceID path, lower-cased with separators turned
-into hyphens: `spase://SMWG/Observatory/Foo/Bar` gives `foo-bar`.
+`<obs>` is the branch slug and `<record-name>` the mission's folder under
+`spase_records/`, both from the Observatory's ResourceID, authority included
+(`scripts/mission_names.py` in the writer's skill):
+`spase://SMWG/Observatory/GOES/16` gives `smwg-goes-16` and `SMWG_GOES_16`;
+`spase://NASA/Observatory/TRACERS/1` gives `nasa-tracers-1` and `NASA_TRACERS_1`.
+`resolve_mission.py` prints both.
 
 **Scope.** This skill writes JSON in the agents repository and nothing else. It
 does NOT:

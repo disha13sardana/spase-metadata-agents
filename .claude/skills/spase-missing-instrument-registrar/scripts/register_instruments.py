@@ -57,6 +57,8 @@ from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, "..", "..", "spase-record-writer", "scripts"))
+import mission_names  # noqa: E402
 import registry  # noqa: E402
 from registry import name_key, observatory_key  # noqa: E402
 DEFAULT_CHECKER = os.path.normpath(os.path.join(
@@ -64,9 +66,9 @@ DEFAULT_CHECKER = os.path.normpath(os.path.join(
 
 # Kept in step with spase-record-writer/scripts/write_records.py so every record
 # the pipeline creates declares the same version.
-TARGET_VERSION = "2.7.1"
+TARGET_VERSION = "2.8.0"
 SCHEMA_LOC = ("https://www.spase-group.org/data/schema "
-              "https://www.spase-group.org/data/schema/spase-2.7.1.xsd")
+              "https://www.spase-group.org/data/schema/spase-2.8.0.xsd")
 
 # Registry convention for "no contact known": 39 of the 50 Instrument records
 # that use the UNKNOWN Person pair it with GeneralContact. The record writer
@@ -84,7 +86,7 @@ COMMIT_MARKER = "Registered missing Instrument records:"
 WRITER_MARKER = "Applied enriched author candidates:"
 PIPELINE_MARKERS = (COMMIT_MARKER, WRITER_MARKER)
 
-# SPASE 2.7.1 InstrumentType enumeration (spase-base-2.7.1/member.tab).
+# SPASE 2.8.0 InstrumentType enumeration (spase-base-2.8.0/member.tab; unchanged since 2.7.1).
 INSTRUMENT_TYPES = {
     "Antenna", "Channeltron", "Coronograph", "DoubleSphere", "DustDetector",
     "ElectronDriftInstrument", "ElectrostaticAnalyser",
@@ -305,7 +307,7 @@ def validate(plan, repo, authority, registry_records, registry_failed, helio_ite
         types = as_list(text_of(e, "instrument_type")) or ["Unspecified"]
         for t in types:
             if t not in INSTRUMENT_TYPES:
-                errors.append("%s: InstrumentType %r is not in the SPASE 2.7.1 "
+                errors.append("%s: InstrumentType %r is not in the SPASE 2.8.0 "
                               "enumeration" % (label, t))
         it = e.get("instrument_type")
         if isinstance(it, dict) and "Unspecified" not in types and not it.get("evidence"):
@@ -530,7 +532,8 @@ def main():
             print(skeleton_xml(e, stamp, note))
         return 0
 
-    slug = re.sub(r"[^a-z0-9]+", "-", (om.group(3) if om else "batch").lower()).strip("-")
+    slug = (mission_names.branch_slug(obs_rec) if mission_names.is_observatory(obs_rec)
+            else "batch")
     branch = args.branch or "instrument-registration-%s" % slug
     # One pull request per mission: build on the Observatory writer's branch, so
     # the final branch carries the Observatory's authors, these records and their

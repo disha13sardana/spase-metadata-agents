@@ -11,7 +11,7 @@ record is answered once rather than re-typed on every run.
 
 Usage:
     python3 run_pipeline.py --repo ~/SMWG \
-        --input spase_records/GOES_16/author_candidates_enriched.json \
+        --input spase_records/SMWG_GOES_16/author_candidates_enriched.json \
         --initials DS
 
     # after filling in the decisions file it prints on first run:
@@ -19,8 +19,8 @@ Usage:
 
     # batch over several records:
     python3 run_pipeline.py --repo ~/SMWG --initials DS \
-        --input spase_records/GOES_16/author_candidates_enriched.json \
-        --input spase_records/GOES_17/author_candidates_enriched.json
+        --input spase_records/SMWG_GOES_16/author_candidates_enriched.json \
+        --input spase_records/SMWG_GOES_17/author_candidates_enriched.json
 
 Flags:
     --no-push        stop after commit
@@ -37,6 +37,9 @@ import os
 import re
 import subprocess
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mission_names  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WRITER = os.path.join(HERE, "write_records.py")
@@ -109,7 +112,7 @@ def derive_artifacts_url(input_path):
 
 
 def record_slug(input_path, data):
-    """GOES_16 from the directory name, else from the ResourceID."""
+    """SMWG_GOES_16 from the directory name, else from the ResourceID."""
     d = os.path.basename(os.path.dirname(os.path.abspath(input_path)))
     if d and d not in (".", "spase_records"):
         return d
@@ -209,8 +212,12 @@ def main():
             return 2
 
     first = json.load(open(inputs[0], encoding="utf-8"))
-    slug = record_slug(inputs[0], first)
-    branch = args.branch or ("author-enrichment-%s" % slug.lower().replace("_", "-"))
+    # An Observatory's branch comes from its ResourceID (mission_names), so it
+    # matches the registrar's and the author mapper's whatever the folder is called.
+    rid0 = first.get("record", "")
+    slug = (mission_names.branch_slug(rid0) if mission_names.is_observatory(rid0)
+            else re.sub(r"[^a-z0-9]+", "-", record_slug(inputs[0], first).lower()).strip("-"))
+    branch = args.branch or ("author-enrichment-%s" % slug)
     if len(inputs) > 1 and not args.branch:
         branch = "author-enrichment-batch-%d-records" % len(inputs)
 

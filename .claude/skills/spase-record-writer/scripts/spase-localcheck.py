@@ -30,7 +30,7 @@ import xml.etree.ElementTree as ET
 NON_RESOLVING_ELEMENTS = {"PriorID"}
 
 SPASE_PREFIX = "spase://"
-SCHEMA_VER_RE = re.compile(r"spase-(\d+)_(\d+)_(\d+)\.xsd")
+SCHEMA_VER_RE = re.compile(r"spase-(\d+)[._](\d+)[._](\d+)\.xsd")
 
 
 def strip_ns(tag):

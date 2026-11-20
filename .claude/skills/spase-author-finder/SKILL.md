@@ -39,7 +39,7 @@ A single SPASE record (its ResourceID, URL, or XML). This is currently focused o
 A single JSON file for human review and downstream consumption. JSON is chosen so the output can be fed directly into the downstream role-assignment agent, renders readably on GitHub, and keeps each source link attached to the claim it supports.
 
 **Save the output AND return it inline.**
-- Save as JSON to: `spase_records/<record-name>/author_candidates.json`, where `<record-name>` is a short slug derived from the ResourceID (e.g. `PROBA2_LYRA_Flarelist`). Create the directory if it does not exist.
+- Save as JSON to: `spase_records/<record-name>/author_candidates.json`, where `<record-name>` comes from the ResourceID with its naming authority: the authority and the rest of the ID, with `/` turned into `_` (`spase://SMWG/Observatory/GOES/16` gives `SMWG_GOES_16`; `spase://NASA/Observatory/TRACERS/1` gives `NASA_TRACERS_1`). For an Observatory, use exactly the record name `.claude/skills/spase-record-writer/scripts/resolve_mission.py` prints: the later steps name their branches by the same rule. Create the directory if it does not exist.
 - Also return a brief inline summary in your response so the user sees the top candidates immediately.
 - (Saving requires the `Write` tool — confirm the agent has it.)
 
@@ -352,7 +352,7 @@ A PI of the *mission* and a PI of *one instrument* are different roles. A reader
 
 Apply the same care to **`FormerPI`**, which is legal but level-blind: it says nothing about whether the person was formerly PI of a mission or of an instrument. Always say which in `role_evidence` — e.g. `"FormerPI of SOHO/CDS (CDS Instrument record Contacts)"` — so a reader isn't left guessing.
 
-**`InstrumentPrincipalInvestigator` is NOT a legal SPASE 2.7.1 role and must never be emitted** — a record using it fails schema validation. The legal `Role` enumeration is closed; every value written into `qualifying_roles` must appear in this list:
+**`InstrumentPrincipalInvestigator` is NOT a legal SPASE role (2.7.1 through 2.8.0) and must never be emitted** — a record using it fails schema validation. The legal `Role` enumeration is closed; every value written into `qualifying_roles` must appear in this list:
 
 ```
 ArchiveSpecialist, Author, CoInvestigator, Contributor, CoPI, DataProducer,

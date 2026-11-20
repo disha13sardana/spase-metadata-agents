@@ -29,8 +29,8 @@ import unicodedata
 from datetime import datetime, timezone
 
 SCHEMA_LOC = ("https://www.spase-group.org/data/schema "
-              "https://www.spase-group.org/data/schema/spase-2.7.1.xsd")
-TARGET_VERSION = "2.7.1"
+              "https://www.spase-group.org/data/schema/spase-2.8.0.xsd")
+TARGET_VERSION = "2.8.0"
 UNKNOWN_ORG = "Unknown"
 
 # Curator-defined precedence. Contact blocks are ordered by each person's
@@ -66,7 +66,7 @@ SCOPE_RANK = {"observatory": 0, "instrument": 1, "component": 2}
 SCOPE_UNSET = len(SCOPE_RANK)
 ROLE_RANK = {r: i for i, r in enumerate(ROLE_PRECEDENCE)}
 
-# The closed Role enumeration in SPASE 2.7.1. A role outside this set is still
+# The closed Role enumeration in SPASE 2.8.0 (unchanged since 2.7.1). A role outside this set is still
 # written -- the input is the authority on who did what -- but it will fail
 # schema validation, so it is logged prominently.
 SPASE_271_ROLES = {
@@ -80,7 +80,7 @@ SPASE_271_ROLES = {
 }
 UNRANKED = len(ROLE_PRECEDENCE)
 
-# SPASE 2.7.1 Person child order -- insertion points are derived from this.
+# SPASE 2.8.0 Person child order (unchanged since 2.7.1) -- insertion points are derived from this.
 PERSON_ORDER = [
     "ResourceID", "NamingAuthority", "ResourceType", "ReleaseDate",
     "PersonName", "OrganizationName", "Address", "Email", "PhoneNumber",
@@ -379,7 +379,7 @@ def build_note(candidate, indent="          ", close_indent="        "):
         entries,
         key=lambda e: (ROLE_RANK.get((e.get("role") or "").strip(), UNRANKED),
                        (e.get("role") or "").strip()))
-    # SPASE 2.7.1 section 3.4: a bare newline is not a break -- a list item is a
+    # SPASE section 3.4 (2.7.1 and later): a bare newline is not a break -- a list item is a
     # line beginning "* ". Normalization strips leading whitespace before the
     # interpretation rules run, and the spec explicitly allows indentation added
     # for XML readability, so the items are indented to sit under the tag and
@@ -563,23 +563,68 @@ def version_tuple(v):
     return tuple(int(p) for p in parts)
 
 
-def bump_schema(txt):
+def bump_schema(txt, with_change=False):
     """Raise a record to TARGET_VERSION; never lower one that is already newer.
 
-    Returns (txt, kept). kept is the record's own Version when it declares a
-    newer one than this writer targets: both Version and schemaLocation are
-    then left exactly as they are, since a newer schema already holds every
-    element the writer adds, and rewriting it would be a silent downgrade.
+    Returns (txt, kept), or (txt, kept, change) with with_change. kept is the
+    record's own Version when it declares a newer one than this writer targets:
+    both Version and schemaLocation are then left exactly as they are, since a
+    newer schema already holds every element the writer adds, and rewriting it
+    would be a silent downgrade. change says what was done, for the
+    RevisionEvent: ("raised", old version), ("corrected", None) when only the
+    schemaLocation was brought into line, or None when nothing changed.
     """
     m = re.search(r"<Version>([^<]*)</Version>", txt)
-    have = version_tuple(m.group(1)) if m else None
+    old_version = m.group(1).strip() if m else ""
+    have = version_tuple(old_version) if m else None
     if have and have > version_tuple(TARGET_VERSION):
-        return txt, m.group(1).strip()
+        return (txt, old_version, None) if with_change else (txt, old_version)
+    before = txt
     txt = re.sub(r'xsi:schemaLocation="[^"]*"',
                  'xsi:schemaLocation="%s"' % SCHEMA_LOC, txt, count=1)
     txt = re.sub(r"<Version>[^<]*</Version>",
                  "<Version>%s</Version>" % TARGET_VERSION, txt, count=1)
-    return txt, None
+    if txt == before:
+        change = None
+    elif old_version != TARGET_VERSION:
+        change = ("raised", old_version or "none")
+    else:
+        change = ("corrected", None)
+    return (txt, None, change) if with_change else (txt, None)
+
+
+def ensure_identity(txt):
+    """Add NamingAuthority and ResourceType right after ResourceID when missing.
+
+    Both are optional in SPASE, but a record should state its own authority and
+    type, and each value is read from the record itself: the authority from its
+    ResourceID (spase://SMWG/... -> SMWG), the type from its resource element
+    (<Instrument> -> Instrument). Returns (txt, list of the elements added).
+    """
+    rm = re.search(r"<Version>[^<]*</Version>\s*<(\w+)>", txt)
+    im = re.search(r"^([ \t]*)<ResourceID>\s*spase://([^/<\s]+)/[^<]*</ResourceID>"
+                   r"[ \t]*\n", txt, re.M)
+    if not rm or not im:
+        return txt, []
+    rtype, authority, ind = rm.group(1), im.group(2), im.group(1)
+    head = txt[im.end():im.end() + 400]
+    has_na = re.match(r"\s*<NamingAuthority>", head) is not None
+    na_m = re.match(r"\s*<NamingAuthority>[^<]*</NamingAuthority>[ \t]*\n", head)
+    after_na = head[na_m.end():] if na_m else head
+    has_rt = re.match(r"\s*<ResourceType>", after_na) is not None
+    insert, added = "", []
+    if not has_na:
+        insert += "%s<NamingAuthority>%s</NamingAuthority>\n" % (ind, authority)
+        added.append("NamingAuthority")
+    if not has_rt:
+        insert += "%s<ResourceType>%s</ResourceType>\n" % (ind, rtype)
+        added.append("ResourceType")
+    if not added:
+        return txt, []
+    at = im.end() + (na_m.end() if na_m else 0)
+    if not has_na:
+        at = im.end()
+    return txt[:at] + insert + txt[at:], added
 
 
 def new_person_xml(pid, name, org, orcid, ror, stamp, note=None):
@@ -952,7 +997,7 @@ def main():
                 log.append("ROLE UNRANKED %s: '%s' is not in the precedence "
                            "list; sorted last" % (pid, r))
             if r not in SPASE_271_ROLES:
-                log.append("ROLE INVALID %s: '%s' is NOT in the SPASE 2.7.1 "
+                log.append("ROLE INVALID %s: '%s' is NOT in the SPASE 2.8.0 "
                            "Role enumeration; this record will fail schema "
                            "validation" % (pid, r))
         roles.sort(key=lambda r: (ROLE_RANK.get(r, UNRANKED), r))
@@ -1038,7 +1083,14 @@ def main():
 
     # ---- target record ----------------------------------------------------
     txt = open(target, encoding="utf-8").read()
-    txt, target_newer = bump_schema(txt)
+    txt, target_newer, version_change = bump_schema(txt, with_change=True)
+    txt, identity_added = ensure_identity(txt)
+    if identity_added:
+        log.append("IDENTITY     %s: added %s"
+                   % (rid, " and ".join(identity_added)))
+    if version_change and version_change[0] == "raised":
+        log.append("VERSION      %s: SPASE %s -> %s"
+                   % (rid, version_change[1], TARGET_VERSION))
     if target_newer:
         log.append("VERSION KEPT %s: record declares SPASE %s, newer than the "
                    "%s this writer targets; Version and schemaLocation left as "
@@ -1113,11 +1165,20 @@ def main():
             log.append("URL ADDED    %d InformationURL entr%s"
                        % (len(url_blocks), "y" if len(url_blocks) == 1 else "ies"))
 
+    if version_change and version_change[0] == "raised":
+        version_clause = ("; updated to SPASE %s (Version and schemaLocation)."
+                          % TARGET_VERSION)
+    elif version_change:
+        version_clause = ("; corrected schemaLocation to match the declared "
+                          "SPASE Version.")
+    else:
+        version_clause = "."
+    if identity_added:
+        version_clause = (version_clause.rstrip(".") + "; added "
+                          + " and ".join(identity_added) + ".")
     note = args.note or (
         "Added mission Contacts with Author and qualifying roles derived from "
-        "mission literature and instrument records" +
-        ("." if target_newer else "; corrected schemaLocation to match the "
-         "declared SPASE Version."))
+        "mission literature and instrument records" + version_clause)
     # Provenance of this edit belongs in the RevisionEvent, which is what a
     # RevisionEvent is for. The URL must be commit-pinned: a branch link drifts
     # as soon as the record is re-enriched and would then appear to corroborate
@@ -1128,8 +1189,34 @@ def main():
     if args.initials:
         note = note.rstrip(".") + ". " + args.initials
 
+    # An empty <RevisionHistory/> becomes an open pair, so the event can go in.
+    txt = re.sub(r"^([ \t]*)<RevisionHistory\s*/>",
+                 r"\g<1><RevisionHistory>\n\g<1></RevisionHistory>", txt,
+                 count=1, flags=re.M)
     m = re.search(r"^([ \t]*)</RevisionHistory>", txt, re.M)
-    if m:
+    if not m:
+        # No RevisionHistory: create one, so the edit is still recorded in the
+        # record. It is optional in SPASE and sits right after the
+        # ResourceHeader's ReleaseDate.
+        hm = re.search(r"^([ \t]*)<ResourceHeader>", txt, re.M)
+        rm = (re.compile(r"^([ \t]*)<ReleaseDate>[^<]*</ReleaseDate>[ \t]*\n",
+                         re.M).search(txt, hm.end()) if hm else None)
+        if rm:
+            ind = rm.group(1)
+            unit = ind[len(hm.group(1)):] or "  "
+            block = ("%s<RevisionHistory>\n%s%s<RevisionEvent>\n"
+                     "%s%s%s<ReleaseDate>%s</ReleaseDate>\n"
+                     "%s%s%s<Note>%s</Note>\n"
+                     "%s%s</RevisionEvent>\n%s</RevisionHistory>\n"
+                     % (ind, ind, unit, ind, unit, unit, stamp,
+                        ind, unit, unit, esc(note), ind, unit, ind))
+            txt = txt[:rm.end()] + block + txt[rm.end():]
+            log.append("REVISION   the record had no RevisionHistory; created one "
+                       "with this RevisionEvent")
+        else:
+            log.append("WARN       no RevisionHistory and no ResourceHeader "
+                       "ReleaseDate in target; no RevisionEvent added")
+    elif m:
         ind = m.group(1)
         # A re-run must not stack a second event carrying the same note. When the
         # last event is already ours, restamp it in place; the pipeline normally
@@ -1148,8 +1235,6 @@ def main():
                      "%s    <Note>%s</Note>\n%s  </RevisionEvent>\n"
                      % (ind, ind, stamp, ind, esc(note), ind))
             txt = txt[:m.start()] + event + txt[m.start():]
-    else:
-        log.append("WARN       no RevisionHistory in target; no RevisionEvent added")
 
     txt = re.sub(r"(<ResourceHeader>.*?)<ReleaseDate>[^<]*</ReleaseDate>",
                  r"\g<1><ReleaseDate>%s</ReleaseDate>" % stamp,

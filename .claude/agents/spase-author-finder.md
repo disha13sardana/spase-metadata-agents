@@ -87,7 +87,7 @@ Key rules from the skill that are easy to get wrong:
   or PI page, current CMAD) names a different current PI, a PI listed only in
   out-of-date Contacts or older sources is `FormerPI` of that instrument.
   So a paper lead who is also that instrument's PI → `["Author", "InstrumentLead"]`.
-  Never emit `InstrumentPrincipalInvestigator` — it is not a legal SPASE 2.7.1 role
+  Never emit `InstrumentPrincipalInvestigator` — it is not a legal SPASE role (2.7.1 through 2.8.0)
   and fails schema validation. Check every role against the legal enumeration in
   the skill before writing it.
 - **Contacts are role-gated and Medium, not Strong.** Only the qualifying roles
@@ -150,5 +150,7 @@ The JSON candidate list defined in the skill — including the top-level `cmad`,
 `instrument_coverage`, `information_urls`, and (for Observatory records)
 `pending_instrument_runs` objects — saved to
 `spase_records/<record-name>/author_candidates.json` (create the directory if
-needed). Also return a brief inline summary of the top candidates, the CMAD
+needed). `<record-name>` includes the naming authority: `SMWG_GOES_16` for
+`spase://SMWG/Observatory/GOES/16`; for an Observatory, use the record name
+`resolve_mission.py` prints. Also return a brief inline summary of the top candidates, the CMAD
 outcome, and any instruments found missing from SPASE.

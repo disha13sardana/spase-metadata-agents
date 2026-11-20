@@ -60,6 +60,8 @@ REGISTRAR = os.path.normpath(os.path.join(
     HERE, "..", "..", "spase-missing-instrument-registrar", "scripts"))
 sys.path.insert(0, HERE)
 sys.path.insert(0, REGISTRAR)
+sys.path.insert(0, os.path.join(HERE, "..", "..", "spase-record-writer", "scripts"))
+import mission_names  # noqa: E402
 import registry  # noqa: E402
 import seed_inputs  # noqa: E402
 
@@ -124,7 +126,7 @@ def main():
     authority = om.group(1)
     obs_dir = os.path.dirname(enriched_path)
     records_dir = os.path.abspath(args.records_dir or os.path.dirname(obs_dir))
-    slug = re.sub(r"[^a-z0-9]+", "-", om.group(3).lower()).strip("-")
+    slug = mission_names.branch_slug(obs)
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     # ---- base branch -----------------------------------------------------
