@@ -32,6 +32,8 @@ Record the time (date) at the start and at the end of each step.
    all the new spase_records/<record name>_*/ files.
 6. Use the spase-record-writer agent on every ready instrument input, with the
    command step 5 prints. Then commit and push any new writer_decisions.json.
+7. Check out the clone's default branch again (the one step 0 printed), so the
+   next run starts from a READY clone. The mission's branches stay as they are.
 
 Stop and ask only if: step 0 is not READY, an agent says it needs a human
 decision it cannot make itself, a writer run fails for a reason other than a

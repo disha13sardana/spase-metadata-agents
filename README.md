@@ -12,7 +12,7 @@
 | `spase-missing-instrument-registrar` | Creates skeleton records for an Observatory's missing instruments | a branch |
 | `spase-instrument-author-mapper` | Builds the writer's input for every instrument of the Observatory, reusing the authors the Observatory run found | one input per instrument |
 
-Each agent's full procedure is in `.claude/skills/<agent>/SKILL.md`. To run them all for one mission with a single command, see [Running a whole mission in one go](#running-a-whole-mission-in-one-go).
+Each agent's full procedure is in `.claude/skills/<agent>/SKILL.md`. To run them all for one mission with a single command, see [Running a whole mission in one go](#running-a-whole-mission-in-one-go); for a list of missions, see [Running several missions from a CSV file](#running-several-missions-from-a-csv-file).
 
 ## Before you start
 
@@ -75,6 +75,28 @@ It works out the record name and the clone from the ID, runs every step above, c
 - Your review moves to the end. The run's summary lists what to check first: the finder's paper choice, low-confidence duplicate rulings, registrar flags and report-only instruments.
 - Claude Code may still ask before running commands such as `git push`. Choose the option that stops it asking again for that command, and the rest of the run goes through.
 - Claude can't see the session's token count or cost. Type `/usage` when the run finishes. On a Pro or Max plan, the dollar figure there is the list-price equivalent, not what you're billed.
+
+### Running several missions from a CSV file
+
+List the Observatories in a CSV file with an `observatory_id` column. An `initials` column is optional, and `#` at the start of a row skips it:
+
+```csv
+observatory_id,initials
+spase://SMWG/Observatory/GOLD,DS
+spase://SMWG/Observatory/ACE,
+# spase://SMWG/Observatory/IMAP
+```
+
+Then type one command in Claude Code:
+
+```text
+/spase-run-batch missions.csv DS
+```
+
+- It checks every row before anything runs (each ID is an Observatory, listed once, and no two share a folder), then runs the missions one after another, exactly as `/spase-run-mission` does.
+- If a mission stops, it records why and goes on to the next. It stops the whole batch only for a problem that would stop every mission after it, such as a refused push.
+- Results go to `missions.results.csv`, next to your file: each mission's status, the branch to open its pull request from, and what to review first. Run the same command again to skip the missions already done and retry the stopped ones.
+- Each mission still ends in its own pull request.
 
 ## Running the scripts directly
 
