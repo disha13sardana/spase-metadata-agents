@@ -1,0 +1,96 @@
+{
+  "_help": "Duplicate-person rulings for this record, made by the writer agent. links[name] = an existing PersonID when it is the same person; a name in creates is a different person and gets a new record. Empty string means not yet ruled. _rationale says why, _confidence is high or low. To change a ruling, edit it here and re-run the writer.",
+  "_candidates": {
+    "Shannon T. Brown": [
+      "M.L.Brown",
+      "Allan.H.Brown",
+      "Richard.L.Brown",
+      "Robert.H.Brown"
+    ],
+    "Heidi N. Becker": [
+      "Randolph.A.Becker"
+    ],
+    "William Hubbard": [
+      "G.Scott.Hubbard"
+    ],
+    "Masafumi Imai": [
+      "T.Imai"
+    ],
+    "Michael Klein": [
+      "Ludwig.Klein",
+      "Hermann.Klein",
+      "Perry.I.Klein",
+      "Harold.P.Klein"
+    ],
+    "Steven M. Levin": [
+      "Gilbert.V.Levin",
+      "William.C.Levin"
+    ],
+    "Cheng Li": [
+      "Xinlin.Li",
+      "Fuk.K.Li"
+    ],
+    "Wen Li": [
+      "Xinlin.Li",
+      "Fuk.K.Li"
+    ],
+    "Kimee Moore": [
+      "Ronald.L.Moore",
+      "D.Moore",
+      "Thomas.E.Moore"
+    ],
+    "Ryan S. Park": [
+      "J.Park",
+      "Hong.Woo.Park",
+      "Chung.Gun.Park"
+    ],
+    "J. W. Alexander": [
+      "Jeanne.L.Leventhal.Alexander",
+      "Joseph.K.Alexander.Jr",
+      "David.Alexander",
+      "Harold.L.Alexander"
+    ]
+  },
+  "links": {
+    "Steven M. Levin": "Steve.Levin"
+  },
+  "creates": [
+    "Shannon T. Brown",
+    "Heidi N. Becker",
+    "William Hubbard",
+    "Masafumi Imai",
+    "Michael Klein",
+    "Steven M. Levin",
+    "Cheng Li",
+    "Wen Li",
+    "Kimee Moore",
+    "Ryan S. Park",
+    "J. W. Alexander"
+  ],
+  "_rationale": {
+    "Shannon T. Brown": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno MWR paper author at JPL, ORCID 0000-0002-7566-8537. The flagged records are M. L. Brown (Lockheed), Allan H. Brown (University City Science Center), Richard L. Brown (NASA MSFC) and Robert H. Brown (University of Arizona): different given names or initials, different institutions, no ORCID, referenced by no record. No other Brown record in Person/ has the first initial S. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Heidi N. Becker": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate leads the Juno SRU at JPL, ORCID 0000-0001-5777-9850. Randolph A. Becker (Vista Laboratories) has a different given name, middle initial and institution, no ORCID, and is referenced by no record. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "William Hubbard": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno Co-I at the University of Arizona, ORCID 0000-0003-3185-4538. G. Scott Hubbard (NASA Ames) has a different given name and institution, no ORCID, and is referenced by no record. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Masafumi Imai": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno Co-I, University of Iowa, ORCID 0000-0002-2814-4036. T. Imai (University of Tokyo) has a different first initial and institution, no ORCID, and is referenced by no record. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Michael Klein": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a deceased Juno Co-I at JPL with no ORCID. Ludwig Klein (Observatoire de Paris), Hermann Klein (DLR), Perry I. Klein (Washington Cable Systems) and Harold P. Klein (NASA Ames) have different given names and institutions. No other Klein record in Person/ is a Michael or M. Klein. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Steven M. Levin": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is the Juno Project Scientist at JPL, ORCID 0000-0003-2242-5459. Gilbert V. Levin (Biospherics Incorporated) and William C. Levin (University of Texas Medical Branch) have different given names and institutions, no ORCID, and are referenced by no record. The links entry sets the ID of the NEW record to Steve.Levin, the ID the curator chose to keep in November 2026; it is not a match to an existing record. Without it, today's input name would give Steven.M.Levin. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Cheng Li": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno Co-I, Caltech, ORCID 0000-0002-8280-3119. Xinlin Li (LASP, University of Colorado Boulder) and Fuk K. Li (JPL) have different given names. The candidate also worked at JPL (2017 to 2019), but the given name differs from Fuk K. No other Li record exists in Person/. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Wen Li": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno Co-I, UCLA, ORCID 0000-0003-3495-4550. Xinlin Li (LASP, University of Colorado Boulder) works in a related field but has a different given name and institution; Fuk K. Li (JPL) also differs in both. No other Li record exists in Person/. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Kimee Moore": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno Co-I at Caltech, ORCID 0000-0003-3162-437X, published as Kimberly M. Moore. Ronald L. Moore (NASA MSFC), D. Moore (University of Kansas) and Thomas E. Moore (NASA GSFC) have different first initials and institutions. No K. Moore record exists in Person/. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "Ryan S. Park": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is a Juno Gravity Science lead at JPL, ORCID 0000-0001-9896-4585. J. Park (College of William and Mary), Hong Woo Park and Chung Gun Park (both GSFC) have different first initials and institutions, no ORCID, and are referenced by no record. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records.",
+    "J. W. Alexander": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - The candidate is second author of the Juno Radiation Monitoring paper (Becker et al. 2017, 10.1007/s11214-017-0345-9); the input has initials only, no ORCID and no affiliation. The two J records differ in middle initial: Joseph K. Alexander, Jr. (GSFC, Voyager PRA and Geotail PWI) and Jeanne L. Leventhal Alexander (Alexander Foundation for Women's). David Alexander (Rice) and Harold L. Alexander (MIT) have different first initials. Agrees with the curator's ruling on the November 2026 Juno run; rechecked against today's input and records."
+  },
+  "_confidence": {
+    "Shannon T. Brown": "high",
+    "Heidi N. Becker": "high",
+    "William Hubbard": "high",
+    "Masafumi Imai": "high",
+    "Michael Klein": "high",
+    "Steven M. Levin": "high",
+    "Cheng Li": "high",
+    "Wen Li": "high",
+    "Kimee Moore": "high",
+    "Ryan S. Park": "high",
+    "J. W. Alexander": "high"
+  }
+}
