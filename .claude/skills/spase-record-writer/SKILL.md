@@ -426,11 +426,18 @@ InstrumentScientist, MetadataContact, MissionManager,
 MissionPrincipalInvestigator, OperationsManager, PrincipalInvestigator,
 ProgramManager, ProgramScientist, ProjectEngineer, ProjectManager,
 ProjectScientist, Publisher, Scientist, TeamLeader, TeamMember,
-TechnicalContact, User
+TechnicalContact, User,
+DeputyProjectScientist, FormerInstrumentLead
 ```
 
 Note what is **not** there: `InstrumentPrincipalInvestigator`. A record using it
 will not validate.
+
+**The last two, `DeputyProjectScientist` and `FormerInstrumentLead`, are on the
+official list ahead of SPASE's next release.** The SPASE team approved them in
+December 2026, so the writer treats them like any other Role. The published
+2.8.0 schema does not list them yet, so schema validation, including SMWG's CI,
+flags a record that carries one until that release is out.
 
 The registry's convention resolves the mission/instrument ambiguity with two
 existing terms rather than a new one: a PI of the mission is
@@ -484,9 +491,10 @@ Contact blocks are ordered by each person's **highest-ranking role**, and the
 `Role` elements inside a block follow the same order:
 
 ```
-MissionPrincipalInvestigator, PrincipalInvestigator, ProjectScientist, CoPI,
-DeputyPI, FormerPI, InstrumentLead, InstrumentScientist, CoInvestigator,
-Author, ProgramScientist
+MissionPrincipalInvestigator, PrincipalInvestigator, ProjectScientist,
+DeputyProjectScientist, CoPI, DeputyPI, FormerPI, InstrumentLead,
+FormerInstrumentLead, InstrumentScientist, CoInvestigator, Author,
+ProgramScientist
 ```
 
 `Author` ranks last, so people carrying only that role follow everyone with a

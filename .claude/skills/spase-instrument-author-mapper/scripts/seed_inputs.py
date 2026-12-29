@@ -61,8 +61,12 @@ def name_key(s):
     """Fold a name for comparison: 'ABC', 'abc', 'A.B.C.' all match."""
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
-INSTRUMENT_LEVEL_ROLES = ["Author", "InstrumentLead", "FormerPI", "InstrumentScientist",
-                          "CoPI", "DeputyPI", "CoInvestigator"]
+INSTRUMENT_LEVEL_ROLES = ["Author", "InstrumentLead", "FormerInstrumentLead",
+                          "InstrumentScientist", "CoPI", "DeputyPI", "CoInvestigator"]
+# On an Instrument record, a former PI of that instrument is its Former
+# Instrument Lead; Observatory files written before that role existed call it
+# FormerPI.
+ROLE_ALIASES = {"FormerPI": "FormerInstrumentLead"}
 SCOPE_ORDER = {"observatory": 0, "instrument": 1, "component": 2}
 INCOMPLETE_REASON = re.compile(r"uncertain|not located|not found|not harvested", re.I)
 SEED_MARKER = "seeded_from"
@@ -144,6 +148,9 @@ def build_seed(enriched, e, plan, today):
         kept = []
         for ir in entries:
             role, scope = ir.get("role"), ir.get("source_scope") or "instrument"
+            if role in ROLE_ALIASES:
+                ir = dict(ir, role=ROLE_ALIASES[role])
+                role = ir["role"]
             if scope == "instrument" and name_key(ir.get("instrument")) in ckeys:
                 scope = "component"   # finder named the component as the instrument
             if role not in INSTRUMENT_LEVEL_ROLES:

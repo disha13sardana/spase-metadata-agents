@@ -40,10 +40,12 @@ ROLE_PRECEDENCE = [
     "MissionPrincipalInvestigator",
     "PrincipalInvestigator",
     "ProjectScientist",
+    "DeputyProjectScientist",
     "CoPI",
     "DeputyPI",
     "FormerPI",
     "InstrumentLead",
+    "FormerInstrumentLead",
     "InstrumentScientist",
     "CoInvestigator",
     "Author",
@@ -66,10 +68,13 @@ SCOPE_RANK = {"observatory": 0, "instrument": 1, "component": 2}
 SCOPE_UNSET = len(SCOPE_RANK)
 ROLE_RANK = {r: i for i, r in enumerate(ROLE_PRECEDENCE)}
 
-# The closed Role enumeration in SPASE 2.8.0 (unchanged since 2.7.1). A role outside this set is still
-# written -- the input is the authority on who did what -- but it will fail
-# schema validation, so it is logged prominently.
-SPASE_271_ROLES = {
+# The official SPASE Role list: the closed enumeration in SPASE 2.8.0
+# (unchanged since 2.7.1), plus DeputyProjectScientist and FormerInstrumentLead,
+# which the SPASE team approved in December 2026 for its next release. Until that
+# release ships, the published schema does not list those two, so validation
+# flags them. A role outside this set is still written -- the input is the
+# authority on who did what -- but it is logged prominently.
+SPASE_ROLES = {
     "ArchiveSpecialist", "Author", "CoInvestigator", "Contributor", "CoPI",
     "DataProducer", "DeputyPI", "Developer", "FormerPI", "GeneralContact",
     "HostContact", "InstrumentLead", "InstrumentScientist", "MetadataContact",
@@ -77,6 +82,8 @@ SPASE_271_ROLES = {
     "PrincipalInvestigator", "ProgramManager", "ProgramScientist",
     "ProjectEngineer", "ProjectManager", "ProjectScientist", "Publisher",
     "Scientist", "TeamLeader", "TeamMember", "TechnicalContact", "User",
+    # Approved December 2026 for the next SPASE release.
+    "DeputyProjectScientist", "FormerInstrumentLead",
 }
 UNRANKED = len(ROLE_PRECEDENCE)
 
@@ -996,8 +1003,8 @@ def main():
             if r not in ROLE_RANK:
                 log.append("ROLE UNRANKED %s: '%s' is not in the precedence "
                            "list; sorted last" % (pid, r))
-            if r not in SPASE_271_ROLES:
-                log.append("ROLE INVALID %s: '%s' is NOT in the SPASE 2.8.0 "
+            if r not in SPASE_ROLES:
+                log.append("ROLE INVALID %s: '%s' is NOT in the SPASE "
                            "Role enumeration; this record will fail schema "
                            "validation" % (pid, r))
         roles.sort(key=lambda r: (ROLE_RANK.get(r, UNRANKED), r))

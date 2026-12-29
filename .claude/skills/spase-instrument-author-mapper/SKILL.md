@@ -55,6 +55,9 @@ Decided with the SMWG curators; apply it, do not re-litigate it per mission.
 - **Suite level only.** A component that has its own record (a suite's component filed
   under the suite's path) gets no input; its papers, links and authors go on the
   suite's input.
+- **A former lead of the instrument is `FormerInstrumentLead`.** Observatory files
+  written before that role was approved call it `FormerPI` in `instrument_roles`;
+  the author mapper renames it for the Instrument record.
 
 ## Input
 

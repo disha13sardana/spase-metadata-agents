@@ -82,10 +82,14 @@ Key rules from the skill that are easy to get wrong:
   `InstrumentLead` (name the instrument in `role_evidence`); `PrincipalInvestigator`
   is only for a PI of the mission/observatory as a whole. Scope decides, not
   seniority — an eminent person listed as PI in an Instrument record's Contacts is
-  still `InstrumentLead`. Say which instrument or mission a `FormerPI` was PI of.
+  still `InstrumentLead`. `FormerPI` is for a former PI of the mission; a former
+  PI or lead of one instrument is `FormerInstrumentLead` (name the instrument).
   `InstrumentLead` is for the *sitting* lead: when a current source (mission team
   or PI page, current CMAD) names a different current PI, a PI listed only in
-  out-of-date Contacts or older sources is `FormerPI` of that instrument.
+  out-of-date Contacts or older sources is `FormerInstrumentLead` of that
+  instrument. A deputy project scientist of the mission is
+  `DeputyProjectScientist`. These two roles are approved for a future SPASE
+  release and are used now, like any other qualifying role.
   So a paper lead who is also that instrument's PI → `["Author", "InstrumentLead"]`.
   Never emit `InstrumentPrincipalInvestigator` — it is not a legal SPASE role (2.7.1 through 2.8.0)
   and fails schema validation. Check every role against the legal enumeration in
