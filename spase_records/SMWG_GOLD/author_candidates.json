@@ -1,0 +1,2583 @@
+{
+  "record": "spase://SMWG/Observatory/GOLD",
+  "date": "2026-12-29",
+  "operating_span": {
+    "start": "2018-01-25",
+    "stop": null
+  },
+  "cmad": {
+    "found": false,
+    "expected": true,
+    "url": null,
+    "notes": "CMAD expected for an operational, NASA-funded mission but not located. Checked: no designated repository is configured; Zenodo search; the GOLD documentation page and the SPDF GOLD documentation directory (both hold a data products guide, release notes and a data issues table, no CMAD); three web searches, the third an extra pass. The GOLD Public Science Data Products Guide (Rev 5.2, 21 January 2026) covers calibration and processing but names no authors on its front page, so it was not used as team evidence."
+  },
+  "instrument_coverage": {
+    "spase_instruments": [
+      "spase://SMWG/Instrument/GOLD"
+    ],
+    "external_roster": [
+      "GOLD"
+    ],
+    "roster_sources": [
+      "https://gold.cs.ucf.edu/science-mission/gold-instrument/",
+      "https://lasp.colorado.edu/instruments/gold-instrument/",
+      "https://gold.cs.ucf.edu/wp-content/uploads/2018/06/GOLD-Fact-Sheet-2018.pdf"
+    ],
+    "missing_from_spase": [],
+    "notes": "GOLD is a single-instrument mission: one far-ultraviolet imaging spectrograph with two identical channels, hosted on the SES-14 communications satellite. The channels are not separate instruments. The Heliophysics Instruments API returned HTTP 502 on every try. The registration result rests on: (1) the live spase-metadata.org GOLD Instrument record and the local SMWG clone, both read this run; (2) no GOLD or SES-14 path at spase-metadata.org under NASA, NOAA or NSF (HTTP 404); (3) file lists of the current hpde GitHub repositories of 28 other authorities, with no Instrument or Observatory path naming GOLD or SES-14, plus a text search of the NASA, NOAA, NSF, ESA, ISWI and KSB-ROB instrument records for the GOLD Observatory ID, with no hits; (4) a cached index of 4512 Instrument records dated 11 November 2026, matched on ObservatoryID, which holds only spase://SMWG/Instrument/GOLD."
+  },
+  "pending_instrument_runs": [],
+  "information_urls": [
+    {
+      "name": "GOLD mission web page",
+      "url": "https://gold.cs.ucf.edu/",
+      "description": "GOLD mission home page at the University of Central Florida, with news, data access and mission information.",
+      "scope": "observatory"
+    },
+    {
+      "name": "GOLD science team",
+      "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+      "description": "Mission leadership, co-investigators, collaborators and project leads.",
+      "scope": "observatory"
+    },
+    {
+      "name": "The Global-Scale Observations of the Limb and Disk (GOLD) Mission",
+      "url": "https://doi.org/10.1007/s11214-017-0392-2",
+      "description": "Mission overview paper describing the science objectives, instrument and data products (Eastes et al. 2017).",
+      "scope": "observatory"
+    },
+    {
+      "name": "NASA GOLD mission page",
+      "url": "https://science.nasa.gov/mission/gold/",
+      "description": "NASA Science page for the GOLD mission.",
+      "scope": "observatory"
+    },
+    {
+      "name": "LASP GOLD mission page",
+      "url": "https://lasp.colorado.edu/missions/gold/",
+      "description": "GOLD mission page at the Laboratory for Atmospheric and Space Physics, the lead institution.",
+      "scope": "observatory"
+    },
+    {
+      "name": "GOLD data documentation",
+      "url": "https://gold.cs.ucf.edu/data/documentation/",
+      "description": "Current data products guide, release notes and data issues table for GOLD.",
+      "scope": "observatory"
+    },
+    {
+      "name": "GOLD instrument page",
+      "url": "https://gold.cs.ucf.edu/science-mission/gold-instrument/",
+      "description": "Description of the GOLD far-ultraviolet imager and its two optical channels.",
+      "scope": "instrument",
+      "instrument": "GOLD"
+    },
+    {
+      "name": "LASP GOLD instrument page",
+      "url": "https://lasp.colorado.edu/instruments/gold-instrument/",
+      "description": "Description of the GOLD imaging spectrograph from the institution that built it.",
+      "scope": "instrument",
+      "instrument": "GOLD"
+    },
+    {
+      "name": "GOLD Mission Implementation: 1. Instrument Design and Early Flight Performance",
+      "url": "https://doi.org/10.1029/2020ja027797",
+      "description": "Instrument description paper covering the design and early flight performance (McClintock et al. 2020).",
+      "scope": "instrument",
+      "instrument": "GOLD"
+    },
+    {
+      "name": "GOLD Mission Implementation: 2. Observations, Data Pipeline, and Level 1 Data Products",
+      "url": "https://doi.org/10.1029/2020ja027809",
+      "description": "Companion paper on the observing sequence, data pipeline and Level 1 data products (McClintock et al. 2020).",
+      "scope": "instrument",
+      "instrument": "GOLD"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Richard W. Eastes",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2)",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Named Principal Investigator on the GOLD science team page and the GOLD contacts page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Second author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "PrincipalInvestigator in the GOLD Observatory record Contacts",
+          "url": "https://spase-metadata.org/SMWG/Observatory/GOLD.html",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "PrincipalInvestigator in the GOLD Instrument record Contacts",
+          "url": "https://spase-metadata.org/SMWG/Instrument/GOLD.html",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Richard.Eastes",
+        "url": "https://spase-metadata.org/SMWG/Person/Richard.Eastes.html"
+      },
+      "orcid": "0000-0003-3679-9793",
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "PrincipalInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2)"
+        },
+        {
+          "role": "PrincipalInvestigator",
+          "source": "Named Principal Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/) and in the GOLD Observatory record Contacts (https://spase-metadata.org/SMWG/Observatory/GOLD.html)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed as Principal Investigator of the GOLD instrument in its SPASE Instrument record Contacts (https://spase-metadata.org/SMWG/Instrument/GOLD.html)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GOLD",
+          "spase_record": "spase://SMWG/Instrument/GOLD",
+          "role": "Author",
+          "source": "Second author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "GOLD",
+          "spase_record": "spase://SMWG/Instrument/GOLD",
+          "role": "InstrumentLead",
+          "source": "Listed as Principal Investigator of the GOLD instrument in its SPASE Instrument record Contacts (https://spase-metadata.org/SMWG/Instrument/GOLD.html)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "William E. McClintock",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2)",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "First author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "First author of the companion paper on GOLD observations, data pipeline and Level 1 products (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Named Deputy Principal Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/William.E.McClintock",
+        "url": "https://spase-metadata.org/SMWG/Person/William.E.McClintock.html"
+      },
+      "orcid": "0000-0002-8142-5398",
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "DeputyPI"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2)"
+        },
+        {
+          "role": "DeputyPI",
+          "source": "Named Deputy Principal Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GOLD",
+          "spase_record": "spase://SMWG/Instrument/GOLD",
+          "role": "Author",
+          "source": "First author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Alan G. Burns",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2)",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Named Project Scientist on the 2018 GOLD fact sheet",
+          "url": "https://gold.cs.ucf.edu/wp-content/uploads/2018/06/GOLD-Fact-Sheet-2018.pdf",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Named Project Scientist on the GOLD science team page as archived 30 September 2022; the archived page of 15 December 2023 and the current page name Wenbin Wang instead",
+          "url": "https://web.archive.org/web/20220930101443/https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Eighth and last author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0001-6024-0020",
+      "affiliation": "High Altitude Observatory, National Center for Atmospheric Research",
+      "activity_dates": "Project Scientist at launch (2018) through at least September 2022; succeeded by December 2023",
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "ProjectScientist"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2)"
+        },
+        {
+          "role": "ProjectScientist",
+          "source": "Project Scientist of the GOLD mission at launch and until at least September 2022, named on the archived mission science team page (https://web.archive.org/web/20220930101443/https://gold.cs.ucf.edu/science-mission/science-team/); the current page names Wenbin Wang as his successor (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Alan C. Hoskins",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Named under Optics & Calibration on the GOLD project organization chart in the Principal Investigator's February 2020 NASA PI forum presentation",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GOLD",
+          "spase_record": "spase://SMWG/Instrument/GOLD",
+          "role": "Author",
+          "source": "Third author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Wenbin Wang",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Named Project Scientist on the current GOLD science team page (first seen in the archived copy of 15 December 2023)",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Wenbin.Wang",
+        "url": "https://spase-metadata.org/SMWG/Person/Wenbin.Wang.html"
+      },
+      "orcid": null,
+      "affiliation": "University Corporation for Atmospheric Research (UCAR)",
+      "activity_dates": "Project Scientist since a date between September 2022 and December 2023",
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "ProjectScientist"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Named Project Scientist of the GOLD mission on the current mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "ProjectScientist",
+          "source": "Named Project Scientist of the GOLD mission on the current mission science team page, succeeding Alan Burns (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Janet U. Kozyra",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Named Program Scientist (NASA Headquarters) on the GOLD science team page, unchanged since at least June 2019",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Janet.U.Kozyra",
+        "url": "https://spase-metadata.org/SMWG/Person/Janet.U.Kozyra.html"
+      },
+      "orcid": null,
+      "affiliation": "NASA Headquarters",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "ProgramScientist"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Named Program Scientist for GOLD at NASA Headquarters on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "ProgramScientist",
+          "source": "Named Program Scientist for GOLD at NASA Headquarters on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Sarah Jones",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Named Mission Scientist (NASA Goddard Space Flight Center) on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "NASA Goddard Space Flight Center",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Named Mission Scientist for GOLD at NASA Goddard Space Flight Center on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Andrey Krywonos",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), 12th of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Named Project Coordinator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Sixth author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Andrey.Krywonos",
+        "url": "https://spase-metadata.org/SMWG/Person/Andrey.Krywonos.html"
+      },
+      "orcid": "0000-0002-1604-8573",
+      "affiliation": "Florida Space Institute, University of Central Florida",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as Project Coordinator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "David N. Anderson",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 4 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Cooperative Institute for Research in Environmental Sciences (CIRES)",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Fourth author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Laila Andersson",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 5 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Fifth author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Mihail Codrescu",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 6 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "National Oceanic and Atmospheric Administration (NOAA)",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Robert E. Daniell",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 8 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Robert.E.Daniell",
+        "url": "https://spase-metadata.org/SMWG/Person/Robert.E.Daniell.html"
+      },
+      "orcid": "0000-0002-9271-7986",
+      "affiliation": "Ionospheric Physics",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Scott L. England",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 9 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Scott.England",
+        "url": "https://spase-metadata.org/SMWG/Person/Scott.England.html"
+      },
+      "orcid": null,
+      "affiliation": "Virginia Tech",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "J. Scott Evans",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 10 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/J.Scott.Evans",
+        "url": "https://spase-metadata.org/SMWG/Person/J.Scott.Evans.html"
+      },
+      "orcid": "0000-0003-2025-5695",
+      "affiliation": "Computational Physics, Inc.",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Katelynn Greer",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "James E. Harvey",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 11 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "College of Optics and Photonics, University of Central Florida",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jerry D. Lumpe",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 13 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Also named Algorithm Manager on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0002-8754-702X",
+      "affiliation": "Computational Physics, Inc.",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Carlos R. Martinis",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 24 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Boston University",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Arthur D. Richmond",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 14 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University Corporation for Atmospheric Research (UCAR)",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "David W. Rusch",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 15 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/David.W.Rusch",
+        "url": "https://spase-metadata.org/SMWG/Person/David.W.Rusch.html"
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Oswald H. W. Siegmund",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 16 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Fourth author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0001-9390-0056",
+      "affiliation": "Space Sciences Laboratory, University of California, Berkeley",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GOLD",
+          "spase_record": "spase://SMWG/Instrument/GOLD",
+          "role": "Author",
+          "source": "Fourth author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Stanley C. Solomon",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 17 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Seventh author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Stanley.C.Solomon",
+        "url": "https://spase-metadata.org/SMWG/Person/Stanley.C.Solomon.html"
+      },
+      "orcid": "0000-0002-5291-3034",
+      "affiliation": "High Altitude Observatory, National Center for Atmospheric Research",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Thomas N. Woods",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 19 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Thomas.N.Woods",
+        "url": "https://spase-metadata.org/SMWG/Person/Thomas.N.Woods.html"
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the GOLD mission on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Douglas J. Strickland",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 18 of 25; confirmed by the project organization chart",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Co-Investigator on the GOLD project organization chart in the Principal Investigator's February 2020 NASA PI forum presentation; not on the mission team page in 2019, 2022 or now",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Co-Investigator on the GOLD project organization chart (https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator on the GOLD project organization chart in the Principal Investigator's February 2020 NASA PI forum presentation (https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf); he is not on the current mission science team page"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Arve Aksnes",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 20 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Collaborator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of Bergen",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Collaborator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Scott A. Budzien",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 21 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Collaborator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Naval Research Laboratory",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Collaborator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Kenneth F. Dymond",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 22 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Collaborator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Naval Research Laboratory",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Collaborator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Francis G. Eparvier",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 23 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Collaborator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Collaborator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jens Oberheide",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 25 of 25; confirmed by the team page",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Collaborator on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Clemson University",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), confirmed as a Collaborator on the mission science team page (https://gold.cs.ucf.edu/science-mission/science-team/)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jason B. McPhate",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the GOLD Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fifth author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "url": "https://doi.org/10.1029/2020ja027797",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Jason.McPhate",
+        "url": "https://spase-metadata.org/SMWG/Person/Jason.McPhate.html"
+      },
+      "orcid": "0000-0001-7504-1999",
+      "affiliation": "Space Sciences Laboratory, University of California, Berkeley",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "GOLD",
+          "spase_record": "spase://SMWG/Instrument/GOLD",
+          "role": "Author",
+          "source": "Fifth author of the GOLD instrument design and flight performance paper (McClintock et al. 2020, 10.1029/2020ja027797)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "John T. Correira",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author of the mission overview paper beyond the fifth position and not on the mission team page; his other evidence is further GOLD co-authorship and a data-product paper, which describe data products rather than the mission",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD mission overview paper (Eastes et al. 2017, 10.1007/s11214-017-0392-2), number 7 of 25",
+          "url": "https://doi.org/10.1007/s11214-017-0392-2",
+          "strength": "Low",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "First author of a GOLD Level 2 data-product paper (Correira et al. 2021, 10.1029/2021ja029517)",
+          "url": "https://doi.org/10.1029/2021ja029517",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/John.Correira",
+        "url": "https://spase-metadata.org/SMWG/Person/John.Correira.html"
+      },
+      "orcid": "0000-0001-6385-5207",
+      "affiliation": "Computational Physics, Inc.",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Stephane Beland",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author in the alphabetical part of the author list of the GOLD data pipeline paper; no other qualifying evidence",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Connie S. Harper",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author in the alphabetical part of the author list of the GOLD data pipeline paper; no other qualifying evidence",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Florida Space Institute, University of Central Florida",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Deepak K. Karan",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author in the alphabetical part of the author list of the GOLD data pipeline paper; no other qualifying evidence",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0002-9903-8230",
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Timothy M. Plummer",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author in the alphabetical part of the author list of the GOLD data pipeline paper; no other qualifying evidence",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0003-2101-3890",
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Blake A. Vanier",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author in the alphabetical part of the author list of the GOLD data pipeline paper; no other qualifying evidence",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Victoir Veibel",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "co-author in the alphabetical part of the author list of the GOLD data pipeline paper; no other qualifying evidence",
+      "evidence": [
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0001-9340-4503",
+      "affiliation": "Computational Physics, Inc.",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Karen B. Bryant",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Science Operations Center Manager on the GOLD team page); also a co-author in the alphabetical part of the GOLD data pipeline paper",
+      "evidence": [
+        {
+          "source": "Science Operations Center Manager on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the GOLD observations, data pipeline and Level 1 products paper (McClintock et al. 2020, 10.1029/2020ja027809)",
+          "url": "https://doi.org/10.1029/2020ja027809",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Mary Bolton",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Project Manager on the GOLD team page)",
+      "evidence": [
+        {
+          "source": "Project Manager on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Matthew King",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Deputy Project Manager on the GOLD team page)",
+      "evidence": [
+        {
+          "source": "Deputy Project Manager on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Susan Batiste",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Systems Engineer on the GOLD team page)",
+      "evidence": [
+        {
+          "source": "Systems Engineer on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Hassan Foroosh",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Science Data Center Lead on the GOLD team page)",
+      "evidence": [
+        {
+          "source": "Science Data Center Lead on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of Central Florida",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Tom Mason",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Communications Lead on the GOLD team page)",
+      "evidence": [
+        {
+          "source": "Communications Lead on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Trent Taylor",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Flight Assurance on the GOLD team page)",
+      "evidence": [
+        {
+          "source": "Flight Assurance on the GOLD science team page",
+          "url": "https://gold.cs.ucf.edu/science-mission/science-team/",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Todd Gossett",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (host mission contact at SES Government Solutions on the 2018 fact sheet)",
+      "evidence": [
+        {
+          "source": "Host Mission contact on the 2018 GOLD fact sheet",
+          "url": "https://gold.cs.ucf.edu/wp-content/uploads/2018/06/GOLD-Fact-Sheet-2018.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "SES Government Solutions",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Ruth Lieberman",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "collaborator on a 2020 project chart only; not an author of the mission overview paper and not on the mission team page",
+      "evidence": [
+        {
+          "source": "Listed as a Collaborator on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Rory Barrett",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Project Manager on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Project Manager on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Dave Crotser",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Optics & Calibration on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Optics & Calibration on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Karl Hubbell",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Optics & Calibration on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Optics & Calibration on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Richard Chimel",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Scheduler on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Scheduler on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Brian Fenton",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Flight Assurance on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Flight Assurance on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Kush Tyagi",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Systems Engineering on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Systems Engineering on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Kathy Pilewskie",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Business on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Business on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Cara Little",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Contracts on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Contracts on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "David Martin",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Thermal Engineering on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Thermal Engineering on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Greg Ucker",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Contamination Analysis on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Contamination Analysis on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Kenny Yoo",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Parts Engineering on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Parts Engineering on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Beth Cervelli",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Flight Software on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Flight Software on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Greg Wright",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Mechanical Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Mechanical Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Darren Erickson",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Mechanical Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Mechanical Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Nat Farber",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Mechanical Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Mechanical Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Colin Miller",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Mechanical Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Mechanical Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Neil White",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Electronic Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Electronic Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Chris Belting",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Electronic Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Electronic Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Scott Gurst",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Electronic Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Electronic Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Reid Gurnee",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Electronic Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Electronic Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Alan Sims",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Electronic Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Electronic Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Stacy Wade",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Electronic Design on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Electronic Design on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Steve Carson",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Science Operations Center on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Science Operations Center on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Russ Panneton",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Science Operations Center on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Science Operations Center on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Susan Bortfeldt",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Management Support on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Management Support on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Elliot Zimmerman",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (Project Integration on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "Project Integration on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Mindy Solivan",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (UCF Contracts on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "UCF Contracts on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Taylor Dearman",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying role only (UCF Contracts on the GOLD project organization chart)",
+      "evidence": [
+        {
+          "source": "UCF Contracts on the GOLD project organization chart (February 2020)",
+          "url": "https://soma.larc.nasa.gov/pi-masters-forums/pi-masters-forum-8/pdf_files/PI-2_GOLD_PIF8_Eastes.pdf",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "James M. Weygand",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "metadata curation role (MetadataContact on GOLD data records), not a mission author",
+      "evidence": [
+        {
+          "source": "MetadataContact in GOLD data record Contacts",
+          "url": "https://github.com/hpde/NASA/tree/master/NumericalData/GOLD",
+          "strength": "Low",
+          "source_scope": null
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/James.M.Weygand",
+        "url": "https://spase-metadata.org/SMWG/Person/James.M.Weygand.html"
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    }
+  ],
+  "notes": [
+    "Mission paper selection confident: (Eastes et al. 2017, 10.1007/s11214-017-0392-2) has the mission name in the title, 25 authors, the highest citation count among the mission-level papers (237 in OpenAlex) and appeared five months before launch. OpenAlex and Semantic Scholar returned it first or among the top results and hold the same 25 authors, matching Crossref; the GOLD Instrument record links the same paper.",
+    "ADS/SciX was not checked because no ADS API token was set and the SciX web page could not be read by script (HTTP 405).",
+    "Semantic Scholar search answered once and then returned HTTP 429, so its evidence is one mission-name search plus lookups by DOI. It also holds a mislabelled duplicate of the mission paper under DOI 10.1029/2020JA027812, which is really a molecular-oxygen data paper; Crossref and OpenAlex were used for the correct match.",
+    "The publisher page of the mission paper returned HTTP 503 on every try. Its author list comes from Crossref, OpenAlex and Semantic Scholar; its text (role statements, acknowledgements) was not read.",
+    "Mission paper author order: the longest alphabetical run at the end is 6 names (Aksnes to Oberheide), which leaves a formal prefix of 19. That prefix is really Eastes, McClintock, Burns followed by an alphabetical block of 16 (Anderson to Woods). Only the first three were credited for position. Authors 4 and 5 (Anderson, Andersson) sit there alphabetically, so they are included at Medium on the team page Co-Investigator listing, not on position.",
+    "Other mission-level papers considered: the 2013 pre-launch paper (Eastes et al. 2013, 10.1029/181gm29) and the first-results paper (Eastes et al. 2020, 10.1029/2020ja027823). Eastes and McClintock lead both, so the choice does not affect them; Codrescu, third on the 2013 paper, is included as a Co-Investigator.",
+    "Instrument paper selection confident: (McClintock et al. 2020, 10.1029/2020ja027797) is titled as the instrument design paper, has 8 authors and appeared two years after launch; OpenAlex and Semantic Scholar agree by DOI. The author list is not alphabetical. The companion paper (McClintock et al. 2020, 10.1029/2020ja027809) is alphabetical from the third author on (14 names), so only McClintock and Eastes are leads there.",
+    "Two Project Scientists are recorded: Alan Burns (launch to at least September 2022) and Wenbin Wang (current). SPASE has no former-project-scientist role, so Burns carries ProjectScientist with his period stated in the source text.",
+    "The team page may be stale in places: Janet Kozyra has been shown as Program Scientist unchanged since at least June 2019. No newer source naming a different Program Scientist was found.",
+    "Mission Scientist is not a SPASE role, so Sarah Jones carries Author only. Collaborators and the Project Coordinator likewise carry Author only.",
+    "Douglas Strickland rests on the mission paper plus a project chart shown in February 2020; the chart may be older than its presentation, since it names a different Project Manager from the team page.",
+    "David N. Anderson (CIRES) has no SMWG Person record. Existing D.Anderson (formerly NOAA-SEL) and David.J.Anderson (University of Michigan) were not linked; the first could be the same person and needs a human check.",
+    "The mission may be at risk: a CEDAR community message of 29 November 2025 said GOLD was slated for termination in the budget request. A GOLD notice of 4 November 2026 describes recent 2026 observations (and a loss of detector sensitivity in Channel A), so it is treated as operating.",
+    "Metadata remark for curators: the GOLD Instrument record gives InstrumentType Photometer, although its own description calls GOLD an imaging spectrograph."
+  ]
+}
