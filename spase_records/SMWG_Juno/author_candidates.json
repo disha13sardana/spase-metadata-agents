@@ -1,0 +1,4793 @@
+{
+  "record": "spase://SMWG/Observatory/Juno",
+  "date": "2026-12-29",
+  "operating_span": {
+    "start": "2011-08-05",
+    "stop": null
+  },
+  "cmad": {
+    "found": false,
+    "expected": true,
+    "url": null,
+    "notes": "CMAD expected for an operational NASA mission but not located. Checked Zenodo, the Planetary Data System node pages for Juno, and the web. Juno is a planetary mission, reviewed by the Planetary Science Division, and the document is a Heliophysics Division requirement, so its absence may be normal. The record has no StopDate, and a 27 October 2026 SwRI release describes Juno as still operating (https://www.eurekalert.org/news-releases/1149431)."
+  },
+  "instrument_coverage": {
+    "spase_instruments": [
+      "spase://SMWG/Instrument/Juno/Ephemeris",
+      "spase://CNES/Instrument/CDPP-AMDA/Juno/FGM",
+      "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+      "spase://CNES/Instrument/CDPP-AMDA/Juno/JEDI",
+      "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+      "spase://CNES/Instrument/CDPP-AMDA/Juno/Ephemeris",
+      "spase://CNES/Instrument/CDPP-AMDA/Juno/Models"
+    ],
+    "external_roster": [
+      "GRAV",
+      "MAG",
+      "MWR",
+      "JADE",
+      "JEDI",
+      "JIRAM",
+      "UVS",
+      "Waves",
+      "JunoCam",
+      "SRU"
+    ],
+    "roster_sources": [
+      "https://science.nasa.gov/mission/juno/",
+      "https://www.missionjuno.swri.edu/the-team",
+      "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+      "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/displayExperiment.action?spacecraftId=2011-040A"
+    ],
+    "missing_from_spase": [
+      "GRAV",
+      "MWR",
+      "JIRAM",
+      "UVS",
+      "JunoCam",
+      "SRU"
+    ],
+    "notes": "The only Instrument record linked to spase://SMWG/Observatory/Juno is Ephemeris, a position data source and not a payload instrument. JADE, JEDI, Waves and the fluxgate magnetometer (FGM, part of MAG) are registered under the CNES authority and link to a separate CNES Observatory record, spase://CNES/Observatory/CDPP-AMDA/Juno. CNES also has Ephemeris and Models, which are not payload instruments. Six instruments have no record under any authority. The Heliophysics Instruments API returned HTTP 502 on every try, so the lookup used the saved registry index of 8-11 November 2026; a listing of the hpde GitHub repositories on 29 December 2026 showed the same Juno records. Roster conflicts: the record Description says both eight experiments and ten instruments, names eleven, omits the SRU, and includes a Scalar Helium Magnetometer (SHM) that no other roster source lists. The Advanced Stellar Compass (ASC) is treated as a component of MAG. NSSDC lists Radiation Monitoring as a separate experiment; it is an investigation that uses the SRU and other instruments, not a separate instrument, and NSSDC does not list JIRAM."
+  },
+  "pending_instrument_runs": [
+    {
+      "instrument": "GRAV",
+      "spase_record": null,
+      "description_paper": "https://doi.org/10.1007/s11214-017-0428-7",
+      "reason": "no SPASE record",
+      "notes": "Paper author list is fully alphabetized, so no authors were taken by position. Folkner and Iess are recorded because other sources name them as leads; Park is the current lead with Iess."
+    },
+    {
+      "instrument": "MWR",
+      "spase_record": null,
+      "description_paper": "https://doi.org/10.1007/s11214-017-0349-5",
+      "reason": "no SPASE record",
+      "notes": "Description paper found; leads and paper authors captured in instrument_roles."
+    },
+    {
+      "instrument": "JIRAM",
+      "spase_record": null,
+      "description_paper": "https://doi.org/10.1007/s11214-014-0094-y",
+      "reason": "no SPASE record",
+      "notes": "Description paper found; leads and paper authors captured in instrument_roles."
+    },
+    {
+      "instrument": "UVS",
+      "spase_record": null,
+      "description_paper": "https://doi.org/10.1007/s11214-014-0040-z",
+      "reason": "no SPASE record",
+      "notes": "Description paper found; leads and paper authors captured in instrument_roles."
+    },
+    {
+      "instrument": "JunoCam",
+      "spase_record": null,
+      "description_paper": "https://doi.org/10.1007/s11214-014-0079-x",
+      "reason": "no SPASE record",
+      "notes": "Lead Candice Hansen died in April 2026; Michael Ravine is the remaining listed lead. No announcement of a successor was found."
+    },
+    {
+      "instrument": "SRU",
+      "spase_record": null,
+      "description_paper": "https://doi.org/10.1007/s11214-017-0345-9",
+      "reason": "no SPASE record; paper-selection uncertain",
+      "notes": "No paper devoted to the SRU was found. The Radiation Monitoring paper is the reference NSSDC cites for it, but covers several instruments, so its first three authors are Medium."
+    }
+  ],
+  "information_urls": [
+    {
+      "name": "Juno mission web page",
+      "url": "https://science.nasa.gov/mission/juno/",
+      "description": "NASA mission page with an overview, timeline and list of science instruments.",
+      "scope": "observatory"
+    },
+    {
+      "name": "Mission Juno (Southwest Research Institute)",
+      "url": "https://www.missionjuno.swri.edu/",
+      "description": "Mission site run by the Principal Investigator institution, with news, images and orbit information.",
+      "scope": "observatory"
+    },
+    {
+      "name": "Juno team page",
+      "url": "https://www.missionjuno.swri.edu/the-team",
+      "description": "Current mission leadership, the lead of each instrument, and the mission Co-Investigators.",
+      "scope": "observatory"
+    },
+    {
+      "name": "Juno mission description (Planetary Data System)",
+      "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+      "description": "Archive description of the mission, its phases, and the lead co-investigator of each instrument.",
+      "scope": "observatory"
+    },
+    {
+      "name": "Juno archive at the PDS Atmospheres Node",
+      "url": "https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/JUNO/juno.html",
+      "description": "Entry point to archived Juno data and documentation.",
+      "scope": "observatory"
+    },
+    {
+      "name": "The Juno Mission",
+      "url": "https://doi.org/10.1007/s11214-017-0429-6",
+      "description": "Mission overview paper describing the science objectives, spacecraft, payload and mission design.",
+      "scope": "observatory"
+    },
+    {
+      "name": "Magnetospheric Science Objectives of the Juno Mission",
+      "url": "https://doi.org/10.1007/s11214-014-0036-8",
+      "description": "Paper describing the magnetospheric science goals of the mission.",
+      "scope": "observatory"
+    },
+    {
+      "name": "The Juno Gravity Science Instrument",
+      "url": "https://doi.org/10.1007/s11214-017-0428-7",
+      "description": "Description paper for the Juno Gravity Science instrument.",
+      "scope": "instrument",
+      "instrument": "GRAV"
+    },
+    {
+      "name": "The Juno Magnetic Field Investigation",
+      "url": "https://doi.org/10.1007/s11214-017-0334-z",
+      "description": "Description paper for the Juno Magnetometer (MAG) instrument.",
+      "scope": "instrument",
+      "instrument": "MAG"
+    },
+    {
+      "name": "MWR: Microwave Radiometer for the Juno Mission to Jupiter",
+      "url": "https://doi.org/10.1007/s11214-017-0349-5",
+      "description": "Description paper for the Juno Microwave Radiometer (MWR) instrument.",
+      "scope": "instrument",
+      "instrument": "MWR"
+    },
+    {
+      "name": "The Jovian Auroral Distributions Experiment (JADE) on the Juno Mission to Jupiter",
+      "url": "https://doi.org/10.1007/s11214-013-9990-9",
+      "description": "Description paper for the Juno JADE instrument.",
+      "scope": "instrument",
+      "instrument": "JADE"
+    },
+    {
+      "name": "The Jupiter Energetic Particle Detector Instrument (JEDI) Investigation for the Juno Mission",
+      "url": "https://doi.org/10.1007/s11214-013-0025-3",
+      "description": "Description paper for the Juno JEDI instrument.",
+      "scope": "instrument",
+      "instrument": "JEDI"
+    },
+    {
+      "name": "JIRAM, the Jovian Infrared Auroral Mapper",
+      "url": "https://doi.org/10.1007/s11214-014-0094-y",
+      "description": "Description paper for the Juno JIRAM instrument.",
+      "scope": "instrument",
+      "instrument": "JIRAM"
+    },
+    {
+      "name": "The Ultraviolet Spectrograph on NASA's Juno Mission",
+      "url": "https://doi.org/10.1007/s11214-014-0040-z",
+      "description": "Description paper for the Juno UVS instrument.",
+      "scope": "instrument",
+      "instrument": "UVS"
+    },
+    {
+      "name": "The Juno Waves Investigation",
+      "url": "https://doi.org/10.1007/s11214-017-0396-y",
+      "description": "Description paper for the Juno Waves instrument.",
+      "scope": "instrument",
+      "instrument": "Waves"
+    },
+    {
+      "name": "Junocam: Juno's Outreach Camera",
+      "url": "https://doi.org/10.1007/s11214-014-0079-x",
+      "description": "Description paper for the Juno JunoCam instrument.",
+      "scope": "instrument",
+      "instrument": "JunoCam"
+    },
+    {
+      "name": "The Juno Radiation Monitoring (RM) Investigation",
+      "url": "https://doi.org/10.1007/s11214-017-0345-9",
+      "description": "Paper on the use of the Stellar Reference Unit and other Juno instruments to monitor radiation at Jupiter.",
+      "scope": "instrument",
+      "instrument": "SRU"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Scott J. Bolton",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Principal Investigator on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "PrincipalInvestigator in this record's Contacts",
+          "url": "https://spase-metadata.org/SMWG/Observatory/Juno.html",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Scott.J.Bolton",
+        "url": "https://spase-metadata.org/SMWG/Person/Scott.J.Bolton.html"
+      },
+      "orcid": null,
+      "affiliation": "Southwest Research Institute",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "PrincipalInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)"
+        },
+        {
+          "role": "PrincipalInvestigator",
+          "source": "Principal Investigator of the Juno mission, named on the Juno team page (https://www.missionjuno.swri.edu/the-team) and in this record's existing Contacts"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Alberto Adriani",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://doi.org/10.1007/s11214-014-0094-y",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Third author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "url": "https://doi.org/10.1007/s11214-017-0345-9",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Former lead of JIRAM: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Alessandro Mura (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "INAF",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of JIRAM: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Alessandro Mura (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "Author",
+          "source": "First author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "SRU",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Third author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of JIRAM: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Alessandro Mura (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Shannon T. Brown",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "url": "https://doi.org/10.1007/s11214-017-0349-5",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Third author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "John E. P. Connerney",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Fourth author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Deputy Principal Investigator on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "First author, ahead of the alphabetized remainder of the author list, of the Magnetometer (MAG) description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "url": "https://doi.org/10.1007/s11214-017-0334-z",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for Magnetometer (MAG) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator in the Contacts of the CNES MAG Instrument record",
+          "url": "https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/FGM.html",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of MAG in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-05",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/John.E.P.Connerney",
+        "url": "https://spase-metadata.org/SMWG/Person/John.E.P.Connerney.html"
+      },
+      "orcid": "0000-0001-7478-6462",
+      "affiliation": "NASA-GSFC",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "DeputyPI",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Fourth author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)"
+        },
+        {
+          "role": "DeputyPI",
+          "source": "Deputy Principal Investigator of the Juno mission, named on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for Magnetometer (MAG) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MAG",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/FGM",
+          "role": "Author",
+          "source": "First author, ahead of the alphabetized remainder of the author list, of the Magnetometer (MAG) description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "MAG",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/FGM",
+          "role": "InstrumentLead",
+          "source": "Listed for Magnetometer (MAG) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "G. Randall Gladstone",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "url": "https://doi.org/10.1007/s11214-014-0040-z",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Former lead of UVS: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Thomas Greathouse (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of UVS in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-03",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/G.Randy.Gladstone",
+        "url": "https://spase-metadata.org/SMWG/Person/G.Randy.Gladstone.html"
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of UVS: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Thomas Greathouse (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "Author",
+          "source": "First author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of UVS: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Thomas Greathouse (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Candice J. Hansen",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "url": "https://doi.org/10.1007/s11214-014-0079-x",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Lead of JunoCam until her death in April 2026 (https://www.psi.edu/staff/profile/candice-hansen-koharcheck/); the Juno team page still lists her together with Michael Ravine (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.psi.edu/staff/profile/candice-hansen-koharcheck/",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for JunoCam on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Candice.Hansen",
+        "url": "https://spase-metadata.org/SMWG/Person/Candice.Hansen.html"
+      },
+      "orcid": null,
+      "affiliation": "PSI",
+      "activity_dates": "until April 2026 (deceased)",
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Lead of JunoCam until her death in April 2026 (https://www.psi.edu/staff/profile/candice-hansen-koharcheck/); the Juno team page still lists her together with Michael Ravine (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "Author",
+          "source": "First author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "FormerInstrumentLead",
+          "source": "Lead of JunoCam until her death in April 2026 (https://www.psi.edu/staff/profile/candice-hansen-koharcheck/); the Juno team page still lists her together with Michael Ravine (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "George B. Hospodarsky",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "url": "https://doi.org/10.1007/s11214-017-0396-y",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), where the name is spelled Hosparkarsky",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/George.B.Hospodarsky",
+        "url": "https://spase-metadata.org/SMWG/Person/George.B.Hospodarsky.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Iowa",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), where the name is spelled Hosparkarsky"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "Waves",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+          "role": "Author",
+          "source": "Second author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Andrew P. Ingersoll",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "url": "https://doi.org/10.1007/s11214-014-0079-x",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 9 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Andrew.P.Ingersoll",
+        "url": "https://spase-metadata.org/SMWG/Person/Andrew.P.Ingersoll.html"
+      },
+      "orcid": null,
+      "affiliation": "Caltech",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Third author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Michael A. Janssen",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "url": "https://doi.org/10.1007/s11214-017-0349-5",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Former lead of Microwave Radiometer (MWR): listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Steve Levin (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of MWR in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-04",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": "0000-0001-5476-731X",
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of Microwave Radiometer (MWR): listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Steve Levin (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "Author",
+          "source": "First author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of Microwave Radiometer (MWR): listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT). The Juno team page now lists Steve Levin (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "William S. Kurth",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "url": "https://doi.org/10.1007/s11214-017-0396-y",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for Waves under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator in the Contacts of the CNES Waves Instrument record",
+          "url": "https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/WAVES.html",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of Waves in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-08",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/William.S.Kurth",
+        "url": "https://spase-metadata.org/SMWG/Person/William.S.Kurth.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Iowa",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for Waves under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "Waves",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+          "role": "Author",
+          "source": "First author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "Waves",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+          "role": "InstrumentLead",
+          "source": "Listed for Waves under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Jonathan I. Lunine",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Jonathan.I.Lunine",
+        "url": "https://spase-metadata.org/SMWG/Person/Jonathan.I.Lunine.html"
+      },
+      "orcid": null,
+      "affiliation": "Cornell",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Barry H. Mauk",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "url": "https://doi.org/10.1007/s11214-013-0025-3",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for JEDI under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator in the Contacts of the CNES JEDI Instrument record",
+          "url": "https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/JEDI.html",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of JEDI in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-06",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Barry.H.Mauk",
+        "url": "https://spase-metadata.org/SMWG/Person/Barry.H.Mauk.html"
+      },
+      "orcid": null,
+      "affiliation": "APL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for JEDI under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JEDI",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JEDI",
+          "role": "Author",
+          "source": "First author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "JEDI",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JEDI",
+          "role": "InstrumentLead",
+          "source": "Listed for JEDI under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "David J. McComas",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author, ahead of the alphabetized remainder of the author list, of the JADE description paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)",
+          "url": "https://doi.org/10.1007/s11214-013-9990-9",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Former lead of JADE: Principal Investigator in the Contacts of the CNES JADE Instrument record (https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/JADE.html). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/JADE.html",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as \"Other Principal Investigator\" of JADE in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/David.J.McComas",
+        "url": "https://spase-metadata.org/SMWG/Person/David.J.McComas.html"
+      },
+      "orcid": null,
+      "affiliation": "Princeton",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author, ahead of the alphabetized remainder of the author list, of the JADE description paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of JADE: Principal Investigator in the Contacts of the CNES JADE Instrument record (https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/JADE.html). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JADE",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+          "role": "Author",
+          "source": "First author, ahead of the alphabetized remainder of the author list, of the JADE description paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        },
+        {
+          "instrument": "JADE",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of JADE: Principal Investigator in the Contacts of the CNES JADE Instrument record (https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/JADE.html). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "David J. Stevenson",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Strong",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Caltech",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "S. E. Jaskulek",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "url": "https://doi.org/10.1007/s11214-013-0025-3",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JEDI",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JEDI",
+          "role": "Author",
+          "source": "Third author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "M. A. Caplinger",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "url": "https://doi.org/10.1007/s11214-014-0079-x",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Second author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "D. L. Kirchner",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "url": "https://doi.org/10.1007/s11214-017-0396-y",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "Waves",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+          "role": "Author",
+          "source": "Third author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "J. E. Oswald",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "url": "https://doi.org/10.1007/s11214-017-0349-5",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Second author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Steven C. Persyn",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "url": "https://doi.org/10.1007/s11214-014-0040-z",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Second author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "John S. Eterno",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "url": "https://doi.org/10.1007/s11214-014-0040-z",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Third author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Dennis K. Haggerty",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "url": "https://doi.org/10.1007/s11214-013-0025-3",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Dennis.K.Haggerty",
+        "url": "https://spase-metadata.org/SMWG/Person/Dennis.K.Haggerty.html"
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JEDI",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JEDI",
+          "role": "Author",
+          "source": "Second author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Gianrico Filacchione",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://doi.org/10.1007/s11214-014-0094-y",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Second author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Tatiana Di Iorio",
+      "status": "included",
+      "confidence": "Strong",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Third author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://doi.org/10.1007/s11214-014-0094-y",
+          "strength": "Strong",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Third author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Third author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Strong"
+        }
+      ]
+    },
+    {
+      "name": "Frédéric Allegrini",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed for JADE under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Lead Co-Investigator for JADE in the Juno mission description at the Planetary Data System",
+          "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for JADE under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JADE",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+          "role": "Author",
+          "source": "Listed for JADE under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "JADE",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+          "role": "InstrumentLead",
+          "source": "Listed for JADE under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Michael D. Allison",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Michael.D.Allison",
+        "url": "https://spase-metadata.org/SMWG/Person/Michael.D.Allison.html"
+      },
+      "orcid": null,
+      "affiliation": "NASA-GISS",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "John D. Anderson",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/John.D.Anderson",
+        "url": "https://spase-metadata.org/SMWG/Person/John.D.Anderson.html"
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Sushil K. Atreya",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Sushil.K.Atreya",
+        "url": "https://spase-metadata.org/SMWG/Person/Sushil.K.Atreya.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Michigan",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Fran Bagenal",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "First author, ahead of the alphabetized remainder of the author list, of the Juno magnetospheric science objectives paper (Bagenal et al. 2014, 10.1007/s11214-014-0036-8)",
+          "url": "https://doi.org/10.1007/s11214-014-0036-8",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 7 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Frances.Bagenal",
+        "url": "https://spase-metadata.org/SMWG/Person/Frances.Bagenal.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Colorado",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Heidi N. Becker",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "First author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "url": "https://doi.org/10.1007/s11214-017-0345-9",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for Stellar Reference Unit (SRU) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of the Juno Radiation Monitoring Investigation in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-10",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "First author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for Stellar Reference Unit (SRU) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "SRU",
+          "spase_record": null,
+          "role": "Author",
+          "source": "First author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "SRU",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for Stellar Reference Unit (SRU) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Michel Blanc",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Michel.Blanc",
+        "url": "https://spase-metadata.org/SMWG/Person/Michel.Blanc.html"
+      },
+      "orcid": null,
+      "affiliation": "IRAP",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jeremy Bloxham",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 13 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Harvard",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Angioletta Coradini",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 14 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Angioletta.Coradini",
+        "url": "https://spase-metadata.org/SMWG/Person/Angioletta.Coradini.html"
+      },
+      "orcid": null,
+      "affiliation": "INAF",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Stan W. H. Cowley",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Stanley.W.H.Cowley",
+        "url": "https://spase-metadata.org/SMWG/Person/Stanley.W.H.Cowley.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Leicester",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Eric M. DeJong",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Eric.M.Dejong",
+        "url": "https://spase-metadata.org/SMWG/Person/Eric.M.Dejong.html"
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "William M. Folkner",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Former lead of Gravity Science: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7). The Juno team page now lists Ryan Park and Luciano Iess (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Principal Investigator of Gravity Science in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-09",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of Gravity Science: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7). The Juno team page now lists Ryan Park and Luciano Iess (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GRAV",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Former lead of Gravity Science: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7). The Juno team page now lists Ryan Park and Luciano Iess (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "GRAV",
+          "spase_record": null,
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of Gravity Science: listed as its lead co-investigator in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7). The Juno team page now lists Ryan Park and Luciano Iess (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Daniel Gautier",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 8 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Daniel.Gautier",
+        "url": "https://spase-metadata.org/SMWG/Person/Daniel.Gautier.html"
+      },
+      "orcid": null,
+      "affiliation": "Observatoire de Paris, Meudon",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jean-Claude Gérard",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Jean-Claude.Gerard",
+        "url": "https://spase-metadata.org/SMWG/Person/Jean-Claude.Gerard.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Liège",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Thomas K. Greathouse",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed for UVS under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for UVS under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Listed for UVS under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for UVS under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Denis Grodent",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of Liège",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Tristan Guillot",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 11 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Observatoire de la Côte d'Azur",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Samuel Gulkis",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Fourth author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "url": "https://doi.org/10.1007/s11214-017-0349-5",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Samuel.L.Gulkis",
+        "url": "https://spase-metadata.org/SMWG/Person/Samuel.L.Gulkis.html"
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fourth author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Ravit Helled",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of Zurich",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "William Hubbard",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 12 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of Arizona",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Luciano Iess",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Ryan Park; also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Luciano.Iess",
+        "url": "https://spase-metadata.org/SMWG/Person/Luciano.Iess.html"
+      },
+      "orcid": null,
+      "affiliation": "Università La Sapienza",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Ryan Park; also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GRAV",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Ryan Park; also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "GRAV",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Ryan Park; also a co-author of the instrument paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Masafumi Imai",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "National Institute of Technology, Japan",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "John Leif Jørgensen",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Lead Co-Investigator for the Advanced Stellar Compass, the star cameras of the magnetometer investigation, in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "url": "https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT",
+          "strength": "Medium",
+          "source_scope": "component"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "DTU",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Lead Co-Investigator for the Advanced Stellar Compass, the star cameras of the magnetometer investigation, in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MAG",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/FGM",
+          "role": "Author",
+          "source": "Lead Co-Investigator for the Advanced Stellar Compass, the star cameras of the magnetometer investigation, in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "source_scope": "component",
+          "confidence": "Medium",
+          "component": "ASC"
+        },
+        {
+          "instrument": "MAG",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/FGM",
+          "role": "InstrumentLead",
+          "source": "Lead Co-Investigator for the Advanced Stellar Compass, the star cameras of the magnetometer investigation, in the Juno mission description at the Planetary Data System (https://pds.nasa.gov/data/pds3/releases/backup/2023/202311-juno/MISSION.CAT); also a co-author of the instrument paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "source_scope": "component",
+          "confidence": "Medium",
+          "component": "ASC"
+        }
+      ]
+    },
+    {
+      "name": "Yohai Kaspi",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Weizmann Institute of Science, Israel",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Michael Klein",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Steven M. Levin",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Fifth author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Project Scientist on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "JPL staff page: Juno Project Scientist, 2008-present",
+          "url": "https://science.jpl.nasa.gov/people/levin/",
+          "strength": "Medium",
+          "source_scope": null
+        },
+        {
+          "source": "Fifth author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "url": "https://doi.org/10.1007/s11214-017-0349-5",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for Microwave Radiometer (MWR) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); his JPL page gives lead co-investigator for the instrument from 2018 to present",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": "Deputy Project Scientist 2005-2008; Project Scientist 2008-present; lead co-investigator for the Microwave Radiometer 2018-present (JPL staff page)",
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "ProjectScientist",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Fifth author of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)"
+        },
+        {
+          "role": "ProjectScientist",
+          "source": "Project Scientist of the Juno mission, named on the Juno team page (https://www.missionjuno.swri.edu/the-team); his JPL page gives 2008 to present (https://science.jpl.nasa.gov/people/levin/)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for Microwave Radiometer (MWR) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); his JPL page gives lead co-investigator for the instrument from 2018 to present"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fifth author of the Microwave Radiometer (MWR) description paper (Janssen et al. 2017, 10.1007/s11214-017-0349-5)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "MWR",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for Microwave Radiometer (MWR) under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); his JPL page gives lead co-investigator for the instrument from 2018 to present",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Cheng Li",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of Michigan",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Wen Li",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Boston University",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Philippe Louarn",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Philippe.Louarn",
+        "url": "https://spase-metadata.org/SMWG/Person/Philippe.Louarn.html"
+      },
+      "orcid": null,
+      "affiliation": "OMP",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Burkhard Militzer",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), where the name is spelled Burkhart",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "University of California, Berkeley",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), where the name is spelled Burkhart"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), where the name is spelled Burkhart"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Kimee Moore",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Caltech",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Alessandro Mura",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Fourth author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "url": "https://doi.org/10.1007/s11214-017-0345-9",
+          "strength": "Low",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for JIRAM under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "INAF/IAPS, Rome, Italy",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for JIRAM under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Listed for JIRAM under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for JIRAM under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team); also a co-author of the instrument paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Glenn S. Orton",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 10 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Glenn.S.Orton",
+        "url": "https://spase-metadata.org/SMWG/Person/Glenn.S.Orton.html"
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Tobias C. Owen",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 6 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Tobias.C.Owen",
+        "url": "https://spase-metadata.org/SMWG/Person/Tobias.C.Owen.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Hawaii",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Chris Paranicas",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "APL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Ryan S. Park",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Luciano Iess",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Luciano Iess"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "GRAV",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Luciano Iess",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "GRAV",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for Gravity Science under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Luciano Iess",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Michael A. Ravine",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Fourth author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "url": "https://doi.org/10.1007/s11214-014-0079-x",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed for JunoCam under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Candice Hansen; named Principal Investigator of JunoCam in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-01)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "MSSS",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator",
+        "InstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "InstrumentLead",
+          "source": "Listed for JunoCam under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Candice Hansen; named Principal Investigator of JunoCam in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-01)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fourth author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "InstrumentLead",
+          "source": "Listed for JunoCam under Investigation Payload on the Juno team page (https://www.missionjuno.swri.edu/the-team), together with Candice Hansen; named Principal Investigator of JunoCam in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-01)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Edward J. Smith",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Edward.J.Smith",
+        "url": "https://spase-metadata.org/SMWG/Person/Edward.J.Smith.html"
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Paul G. Steffes",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "Georgia Tech",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Edward C. Stone",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Edward.C.Stone.Jr",
+        "url": "https://spase-metadata.org/SMWG/Person/Edward.C.Stone.Jr.html"
+      },
+      "orcid": null,
+      "affiliation": "Caltech",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Richard M. Thorne",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 17 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Richard.M.Thorne",
+        "url": "https://spase-metadata.org/SMWG/Person/Richard.M.Thorne.html"
+      },
+      "orcid": null,
+      "affiliation": "UCLA",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team), which notes that this person is deceased"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "J. Hunter Waite",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Jack.Hunter.Waite.Jr",
+        "url": "https://spase-metadata.org/SMWG/Person/Jack.Hunter.Waite.Jr.html"
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "CoInvestigator"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "CoInvestigator",
+          "source": "Listed as a Co-Investigator of the Juno mission on the Juno team page (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "Philip W. Valek",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Former lead of JADE: Principal Investigator in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author",
+        "FormerInstrumentLead"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Former lead of JADE: Principal Investigator in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of JADE: Principal Investigator in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "JADE",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+          "role": "Author",
+          "source": "Former lead of JADE: Principal Investigator in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        },
+        {
+          "instrument": "JADE",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JADE",
+          "role": "FormerInstrumentLead",
+          "source": "Former lead of JADE: Principal Investigator in the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=2011-040A-07); also a co-author of the instrument paper (McComas et al. 2013, 10.1007/s11214-013-9990-9). The Juno team page now lists Frederic Allegrini (https://www.missionjuno.swri.edu/the-team)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "J. W. Alexander",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Second author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "url": "https://doi.org/10.1007/s11214-017-0345-9",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": "instrument",
+      "qualifying_roles": [
+        "Author"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Second author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "SRU",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Second author of the Juno Radiation Monitoring Investigation paper, the closest published description of the Stellar Reference Unit; it also covers the use of JIRAM, the magnetometer star cameras and other instruments (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Jared R. Espley",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "Juno Program Scientist since 2014, on part-time assignment to NASA Headquarters, per his NASA Goddard staff page (https://science.gsfc.nasa.gov/sci/bio/jared.r.espley)",
+          "url": "https://science.gsfc.nasa.gov/sci/bio/jared.r.espley",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author of the Magnetometer (MAG) description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z); his NASA Goddard staff page says he helped develop the instrument (https://science.gsfc.nasa.gov/sci/bio/jared.r.espley)",
+          "url": "https://doi.org/10.1007/s11214-017-0334-z",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "NASA Goddard Space Flight Center",
+      "activity_dates": "Juno Program Scientist since 2014 (GSFC staff page)",
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "ProgramScientist"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Juno Program Scientist since 2014, on part-time assignment to NASA Headquarters, per his NASA Goddard staff page (https://science.gsfc.nasa.gov/sci/bio/jared.r.espley)"
+        },
+        {
+          "role": "ProgramScientist",
+          "source": "Juno Program Scientist since 2014, on part-time assignment to NASA Headquarters, per his NASA Goddard staff page (https://science.gsfc.nasa.gov/sci/bio/jared.r.espley)"
+        }
+      ],
+      "instrument_roles": [
+        {
+          "instrument": "MAG",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/FGM",
+          "role": "Author",
+          "source": "Co-author of the Magnetometer (MAG) description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z); his NASA Goddard staff page says he helped develop the instrument (https://science.gsfc.nasa.gov/sci/bio/jared.r.espley)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Mary M. Mellott",
+      "status": "included",
+      "confidence": "Medium",
+      "exclusion_reason": null,
+      "evidence": [
+        {
+          "source": "ProjectScientist in this record's Contacts (the Juno team page names Steve Levin as Project Scientist)",
+          "url": "https://spase-metadata.org/SMWG/Observatory/Juno.html",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Juno Program Scientist, NASA Headquarters, in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-040A",
+          "strength": "Medium",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "ProjectScientist in the Contacts of the Juno Ephemeris Instrument record",
+          "url": "https://spase-metadata.org/SMWG/Instrument/Juno/Ephemeris.html",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Mary.M.Mellott",
+        "url": "https://spase-metadata.org/SMWG/Person/Mary.M.Mellott.html"
+      },
+      "orcid": null,
+      "affiliation": "NASA Headquarters",
+      "activity_dates": null,
+      "authorship_scope": "observatory",
+      "qualifying_roles": [
+        "Author",
+        "ProgramScientist"
+      ],
+      "role_evidence": [
+        {
+          "role": "Author",
+          "source": "Program Scientist of the Juno mission at NASA Headquarters, per the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-040A). This record's existing Contacts list her as Project Scientist, a post the Juno team page gives to Steve Levin (https://www.missionjuno.swri.edu/the-team)"
+        },
+        {
+          "role": "ProgramScientist",
+          "source": "Program Scientist of the Juno mission at NASA Headquarters, per the NSSDC Master Catalog (https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-040A). This record's existing Contacts list her as Project Scientist, a post the Juno team page gives to Steve Levin (https://www.missionjuno.swri.edu/the-team)"
+        }
+      ],
+      "instrument_roles": []
+    },
+    {
+      "name": "C. E. Schlemm",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the JEDI Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fourth author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "url": "https://doi.org/10.1007/s11214-013-0025-3",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "JEDI",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/JEDI",
+          "role": "Author",
+          "source": "Fourth author of the JEDI description paper (Mauk et al. 2013, 10.1007/s11214-013-0025-3)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "E. Jensen",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the JunoCam Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fifth author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "url": "https://doi.org/10.1007/s11214-014-0079-x",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "JunoCam",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fifth author of the JunoCam description paper (Hansen et al. 2014, 10.1007/s11214-014-0079-x)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "B. T. Mokrzycki",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the Waves Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fourth author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "url": "https://doi.org/10.1007/s11214-017-0396-y",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "Waves",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+          "role": "Author",
+          "source": "Fourth author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "T. F. Averkamp",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the Waves Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fifth author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "url": "https://doi.org/10.1007/s11214-017-0396-y",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "Waves",
+          "spase_record": "spase://CNES/Instrument/CDPP-AMDA/Juno/WAVES",
+          "role": "Author",
+          "source": "Fifth author of the Waves description paper (Kurth et al. 2017, 10.1007/s11214-017-0396-y)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Brandon C. Walther",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the UVS Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fourth author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "url": "https://doi.org/10.1007/s11214-014-0040-z",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fourth author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "David C. Slater",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the UVS Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fifth author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "url": "https://doi.org/10.1007/s11214-014-0040-z",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Named under \"In honor of\" on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "UVS",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fifth author of the UVS description paper (Gladstone et al. 2014, 10.1007/s11214-014-0040-z)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Diego Turrini",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the JIRAM Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fourth author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://doi.org/10.1007/s11214-014-0094-y",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fourth author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Raffaella Noschese",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "instrument-team depth — belongs to the JIRAM Instrument-record run",
+      "evidence": [
+        {
+          "source": "Fifth author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://doi.org/10.1007/s11214-014-0094-y",
+          "strength": "Medium",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": [
+        {
+          "instrument": "JIRAM",
+          "spase_record": null,
+          "role": "Author",
+          "source": "Fifth author of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "source_scope": "instrument",
+          "confidence": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "Mario Acuña",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "dedication on the mission team page only",
+      "evidence": [
+        {
+          "source": "Named under \"In honor of\" on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Mario.H.Acuna",
+        "url": "https://spase-metadata.org/SMWG/Person/Mario.H.Acuna.html"
+      },
+      "orcid": null,
+      "affiliation": "NASA-GSFC",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Richard Grammier",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "dedication on the mission team page only",
+      "evidence": [
+        {
+          "source": "Named under \"In honor of\" on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Don Gurnett",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "dedication on the mission team page only",
+      "evidence": [
+        {
+          "source": "Named under \"In honor of\" on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Donald.A.Gurnett",
+        "url": "https://spase-metadata.org/SMWG/Person/Donald.A.Gurnett.html"
+      },
+      "orcid": null,
+      "affiliation": "University of Iowa",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Ron Oliversen",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "dedication on the mission team page only",
+      "evidence": [
+        {
+          "source": "Named under \"In honor of\" on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author in the alphabetized part of the MAG description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "url": "https://doi.org/10.1007/s11214-017-0334-z",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "NASA-GSFC",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Cyndi Kempe",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Science Investigation Office on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Matt Johnson",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Project Manager on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Erick Sturm",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Chief Engineer on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Tracy Van Houten",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Deputy Chief Engineer on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Bruce Waggoner",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Mission Assurance Manager on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "John Bordi",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Mission Manager on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Marty Brennan",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Mission Planning Engineer on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Annabel Kennedy",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Ground Data System Engineer on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Paul Stumpf",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Navigation on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Chris Armstrong",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Mission Planning and Sequencing on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jennifer Delavan",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Spacecraft Operations on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "LM",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Prachet Mokashi",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management, engineering or operations role only; not a qualifying role",
+      "evidence": [
+        {
+          "source": "Science Operations on the Juno team page",
+          "url": "https://www.missionjuno.swri.edu/the-team",
+          "strength": "Low",
+          "source_scope": "observatory"
+        },
+        {
+          "source": "Co-author (number 16 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "SwRI",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Jan L. Chodas",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "management role only (Project Manager); not a qualifying role",
+      "evidence": [
+        {
+          "source": "Juno Project Manager in the NSSDC Master Catalog",
+          "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-040A",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "JPL",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "S. K. Stephens",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "mission paper co-author beyond the fifth position, not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author (number 15 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "R. Thorpe",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "mission paper co-author beyond the fifth position, not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author (number 18 of 18) of the Juno mission overview paper (Bolton et al. 2017, 10.1007/s11214-017-0429-6)",
+          "url": "https://doi.org/10.1007/s11214-017-0429-6",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "N. Alexander",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "listed alphabetically in the JADE paper, so position says nothing about contribution, and not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author in the alphabetized part of the author list of the JADE description paper (McComas et al. 2013, 10.1007/s11214-013-9990-9)",
+          "url": "https://doi.org/10.1007/s11214-013-9990-9",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "M. Benn",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "listed alphabetically in the MAG paper, so position says nothing about contribution, and not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author in the alphabetized part of the author list of the Magnetometer (MAG) description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "url": "https://doi.org/10.1007/s11214-017-0334-z",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "J. B. Bjarnø",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "listed alphabetically in the MAG paper, so position says nothing about contribution, and not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author in the alphabetized part of the author list of the Magnetometer (MAG) description paper (Connerney et al. 2017, 10.1007/s11214-017-0334-z)",
+          "url": "https://doi.org/10.1007/s11214-017-0334-z",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Sami W. Asmar",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "listed alphabetically in the GRAV paper, so position says nothing about contribution, and not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author in the alphabetized author list of the Gravity Science description paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)",
+          "url": "https://doi.org/10.1007/s11214-017-0428-7",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Sami.W.Asmar",
+        "url": "https://spase-metadata.org/SMWG/Person/Sami.W.Asmar.html"
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Dustin R. Buccino",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "listed alphabetically in the GRAV paper, so position says nothing about contribution, and not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author in the alphabetized author list of the Gravity Science description paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)",
+          "url": "https://doi.org/10.1007/s11214-017-0428-7",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Timothy P. Cornish",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "listed alphabetically in the GRAV paper, so position says nothing about contribution, and not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Co-author in the alphabetized author list of the Gravity Science description paper (Asmar et al. 2017, 10.1007/s11214-017-0428-7)",
+          "url": "https://doi.org/10.1007/s11214-017-0428-7",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "A. Cicchetti",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "fifth author of a paper whose choice as the SRU description is uncertain, not corroborated by another source",
+      "evidence": [
+        {
+          "source": "Fifth author of the Juno Radiation Monitoring Investigation paper (Becker et al. 2017, 10.1007/s11214-017-0345-9)",
+          "url": "https://doi.org/10.1007/s11214-017-0345-9",
+          "strength": "Low",
+          "source_scope": "instrument"
+        },
+        {
+          "source": "Co-author (number 6) of the JIRAM description paper (Adriani et al. 2014, 10.1007/s11214-014-0094-y)",
+          "url": "https://doi.org/10.1007/s11214-014-0094-y",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Henry Throop",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "Deputy Program Scientist for Juno: SPASE has no such role and nothing else supports authorship",
+      "evidence": [
+        {
+          "source": "Deputy Program Scientist for Juno, per his NASA Headquarters page",
+          "url": "https://science.nasa.gov/researchers/sara/program-officers-list/henry-throop",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": "NASA Headquarters (ASRC)",
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Lee Frost Bargatze",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "metadata curation role (MetadataContact), not an author",
+      "evidence": [
+        {
+          "source": "MetadataContact in this record's Contacts",
+          "url": "https://spase-metadata.org/SMWG/Observatory/Juno.html",
+          "strength": "Low",
+          "source_scope": "observatory"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Lee.Frost.Bargatze",
+        "url": "https://spase-metadata.org/SMWG/Person/Lee.Frost.Bargatze.html"
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "Elena Budnik",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "non-qualifying contact role only",
+      "evidence": [
+        {
+          "source": "TechnicalContact in the CNES Juno Ephemeris record",
+          "url": "https://spase-metadata.org/CNES/Instrument/CDPP-AMDA/Juno/Ephemeris.html",
+          "strength": "Low",
+          "source_scope": "instrument"
+        }
+      ],
+      "person_record": {
+        "id": "spase://SMWG/Person/Elena.Budnik",
+        "url": "https://spase-metadata.org/SMWG/Person/Elena.Budnik.html"
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "ZCB (initials only)",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "metadata submitter only (2026-05-28); full name not given in the record",
+      "evidence": [
+        {
+          "source": "Initials in this record's RevisionHistory",
+          "url": "https://spase-metadata.org/SMWG/Observatory/Juno.html",
+          "strength": "Low",
+          "source_scope": null
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    },
+    {
+      "name": "JWL (initials only)",
+      "status": "excluded",
+      "confidence": null,
+      "exclusion_reason": "metadata submitter only (2026-07-20); full name not given in the record",
+      "evidence": [
+        {
+          "source": "Initials in this record's RevisionHistory",
+          "url": "https://spase-metadata.org/SMWG/Observatory/Juno.html",
+          "strength": "Low",
+          "source_scope": null
+        }
+      ],
+      "person_record": {
+        "id": null,
+        "url": null
+      },
+      "orcid": null,
+      "affiliation": null,
+      "activity_dates": null,
+      "authorship_scope": null,
+      "qualifying_roles": [],
+      "role_evidence": [],
+      "instrument_roles": []
+    }
+  ],
+  "notes": [
+    "Mission paper: (Bolton et al. 2017, 10.1007/s11214-017-0429-6), title 'The Juno Mission', 18 authors, 432 citations in OpenAlex. OpenAlex, Semantic Scholar and Crossref agree on the paper and its author order. Selection is confident; the paper came out six years after launch but one year after arrival at Jupiter, as part of the mission's reference collection. The author list is not alphabetized.",
+    "ADS/SciX was not checked because no ADS API token was set. Semantic Scholar was rate limited at first and answered on a later try; its separate keyword search never answered, so it confirmed the chosen papers by DOI and did not search independently.",
+    "Not used as the mission paper: (Bolton & the Juno Science Team 2010, 10.1017/s1743921310007313), a short conference paper; (Bagenal et al. 2014, 10.1007/s11214-014-0036-8), on magnetospheric objectives only, whose list is alphabetized after Bagenal; and the two-author editorial (Bolton & Connerney 2017, 10.1007/s11214-017-0430-0).",
+    "Author order: JADE, MAG alphabetized after the first author (JADE has one name out of order at the very end, White after Wilson, treated as alphabetized); JEDI alphabetized after the fourth; Gravity Science fully alphabetized; UVS, JunoCam, JIRAM and Waves not alphabetized; MWR's final six names are in alphabetical order, far beyond the positions used.",
+    "The Radiation Monitoring paper lists 'The Selex Galileo Juno SRU Team' first in Crossref; it is a team name and not a candidate. Semantic Scholar puts Becker first.",
+    "All 55 people the Juno team page lists as Co-Investigators are included at Medium, as was done for GOLD and MMS. This makes the list long; a curator may prefer fewer. The page is undated, but agrees with recent news reports on JIRAM (Mura) and Gravity Science (Park).",
+    "The Juno team page lists one or two people per instrument without the title Principal Investigator, so those entries are Medium.",
+    "Mary Mellott: the existing Contacts say ProjectScientist, NSSDC says Program Scientist, and the mission names Steve Levin as Project Scientist. She is recorded as ProgramScientist. Jared Espley has held that post since 2014, so she is probably a former Program Scientist; SPASE has no role for that. Needs a curator's decision.",
+    "Candice Hansen died on 11 April 2026 (Planetary Science Institute), so she is FormerInstrumentLead of JunoCam although the team page still lists her.",
+    "CNES keeps its own Person records for Bolton and Connerney (spase://CNES/Person/CDPP-AMDA/Scott.Bolton and .../Connerney); the SMWG records are used here.",
+    "Springer pages returned HTTP 503 and the JPL Juno press kit HTTP 403, so author lists come from Crossref and OpenAlex, not the printed papers. A dedicated description paper for the ASC was not found; the MAG paper covers it."
+  ]
+}
