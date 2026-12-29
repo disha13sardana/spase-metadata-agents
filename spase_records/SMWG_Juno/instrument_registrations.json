@@ -1,0 +1,165 @@
+{
+  "observatory_record": "spase://SMWG/Observatory/Juno",
+  "source_file": "spase_records/SMWG_Juno/author_candidates_enriched.json",
+  "date": "2026-12-29",
+  "entries": [
+    {
+      "instrument": "GRAV",
+      "source_entries": [
+        "pending_instrument_runs: GRAV",
+        "instrument_coverage.missing_from_spase: GRAV"
+      ],
+      "action": "create",
+      "skip_reason": null,
+      "resource_id": "spase://SMWG/Instrument/Juno/GRAV",
+      "resource_name": "Gravity Science",
+      "alternate_names": [
+        "GRAV",
+        "GS"
+      ],
+      "name_sources": "Sources read 2026-12-29: NASA mission page (https://science.nasa.gov/mission/juno/), Juno team page (https://www.missionjuno.swri.edu/the-team), NSSDC experiment list for 2011-040A. NASA 'Gravity Science (GS)'; NSSDC 'Gravity Science (GRAV)'; team page 'Gravity (X, Ka)'.",
+      "observatory_id": "spase://SMWG/Observatory/Juno",
+      "existence_check": {
+        "clone": "Instrument/Juno/ on author-enrichment-smwg-juno @ 3b81597cf holds only Ephemeris.xml.",
+        "registry": "Heliophysics Instruments API: NOT available (HTTP 502 on every request, 2026-12-29). Checked instead: registry.py lookup --registry-dir on fresh clones (2026-12-29) of the hpde GitHub repositories, 4546 Instrument records. ObservatoryID Juno under SMWG has only Ephemeris; spase://CNES/Observatory/CDPP-AMDA/Juno has Ephemeris, FGM, JADE, JEDI, Models, WAVES. A search of record names under every Observatory for this instrument's acronym and full names found no Juno record. The saved API list of 2026-11-11 (4518 instruments) shows the same Juno records."
+      },
+      "description_paper": "https://doi.org/10.1007/s11214-017-0428-7",
+      "not_duplicate_of": [],
+      "flags": [
+        "outside heliophysics: Jupiter's gravity field and interior",
+        "sources abbreviate it differently: NSSDC GRAV, NASA GS; the ResourceID uses GRAV, as the Observatory run does",
+        "a radio-science investigation using the spacecraft's radio link, not a separate sensor"
+      ]
+    },
+    {
+      "instrument": "MWR",
+      "source_entries": [
+        "pending_instrument_runs: MWR",
+        "instrument_coverage.missing_from_spase: MWR"
+      ],
+      "action": "create",
+      "skip_reason": null,
+      "resource_id": "spase://SMWG/Instrument/Juno/MWR",
+      "resource_name": "Microwave Radiometer",
+      "alternate_names": [
+        "MWR"
+      ],
+      "name_sources": "Sources read 2026-12-29: NASA mission page (https://science.nasa.gov/mission/juno/), Juno team page (https://www.missionjuno.swri.edu/the-team), NSSDC experiment list for 2011-040A. Same name on all three.",
+      "observatory_id": "spase://SMWG/Observatory/Juno",
+      "existence_check": {
+        "clone": "Instrument/Juno/ on author-enrichment-smwg-juno @ 3b81597cf holds only Ephemeris.xml.",
+        "registry": "Heliophysics Instruments API: NOT available (HTTP 502 on every request, 2026-12-29). Checked instead: registry.py lookup --registry-dir on fresh clones (2026-12-29) of the hpde GitHub repositories, 4546 Instrument records. ObservatoryID Juno under SMWG has only Ephemeris; spase://CNES/Observatory/CDPP-AMDA/Juno has Ephemeris, FGM, JADE, JEDI, Models, WAVES. A search of record names under every Observatory for this instrument's acronym and full names found no Juno record. The saved API list of 2026-11-11 (4518 instruments) shows the same Juno records."
+      },
+      "description_paper": "https://doi.org/10.1007/s11214-017-0349-5",
+      "not_duplicate_of": [],
+      "flags": [
+        "outside heliophysics: Jupiter's deep atmosphere (water, ammonia, temperature)"
+      ]
+    },
+    {
+      "instrument": "JIRAM",
+      "source_entries": [
+        "pending_instrument_runs: JIRAM",
+        "instrument_coverage.missing_from_spase: JIRAM"
+      ],
+      "action": "create",
+      "skip_reason": null,
+      "resource_id": "spase://SMWG/Instrument/Juno/JIRAM",
+      "resource_name": "Jovian Infrared Auroral Mapper",
+      "alternate_names": [
+        "JIRAM"
+      ],
+      "name_sources": "Sources read 2026-12-29: NASA mission page (https://science.nasa.gov/mission/juno/), Juno team page (https://www.missionjuno.swri.edu/the-team), NSSDC experiment list for 2011-040A. NASA 'Jovian Infrared Auroral Mapper (JIRAM)'; team page 'JIRAM'; absent from the NSSDC list.",
+      "observatory_id": "spase://SMWG/Observatory/Juno",
+      "existence_check": {
+        "clone": "Instrument/Juno/ on author-enrichment-smwg-juno @ 3b81597cf holds only Ephemeris.xml.",
+        "registry": "Heliophysics Instruments API: NOT available (HTTP 502 on every request, 2026-12-29). Checked instead: registry.py lookup --registry-dir on fresh clones (2026-12-29) of the hpde GitHub repositories, 4546 Instrument records. ObservatoryID Juno under SMWG has only Ephemeris; spase://CNES/Observatory/CDPP-AMDA/Juno has Ephemeris, FGM, JADE, JEDI, Models, WAVES. A search of record names under every Observatory for this instrument's acronym and full names found no Juno record. The saved API list of 2026-11-11 (4518 instruments) shows the same Juno records."
+      },
+      "description_paper": "https://doi.org/10.1007/s11214-014-0094-y",
+      "not_duplicate_of": [],
+      "flags": [
+        "partly outside heliophysics: observes auroras, but also atmospheric composition and the surfaces of Jupiter's moons"
+      ]
+    },
+    {
+      "instrument": "UVS",
+      "source_entries": [
+        "pending_instrument_runs: UVS",
+        "instrument_coverage.missing_from_spase: UVS"
+      ],
+      "action": "create",
+      "skip_reason": null,
+      "resource_id": "spase://SMWG/Instrument/Juno/UVS",
+      "resource_name": "Ultraviolet Spectrograph",
+      "alternate_names": [
+        "UVS",
+        "Ultraviolet Imaging Spectrograph"
+      ],
+      "name_sources": "Sources read 2026-12-29: NASA mission page (https://science.nasa.gov/mission/juno/), Juno team page (https://www.missionjuno.swri.edu/the-team), NSSDC experiment list for 2011-040A. NASA 'Ultraviolet Spectrograph (UVS)'; NSSDC 'Ultraviolet Imaging Spectrograph (UVS)'.",
+      "observatory_id": "spase://SMWG/Observatory/Juno",
+      "existence_check": {
+        "clone": "Instrument/Juno/ on author-enrichment-smwg-juno @ 3b81597cf holds only Ephemeris.xml.",
+        "registry": "Heliophysics Instruments API: NOT available (HTTP 502 on every request, 2026-12-29). Checked instead: registry.py lookup --registry-dir on fresh clones (2026-12-29) of the hpde GitHub repositories, 4546 Instrument records. ObservatoryID Juno under SMWG has only Ephemeris; spase://CNES/Observatory/CDPP-AMDA/Juno has Ephemeris, FGM, JADE, JEDI, Models, WAVES. A search of record names under every Observatory for this instrument's acronym and full names found no Juno record. The saved API list of 2026-11-11 (4518 instruments) shows the same Juno records."
+      },
+      "description_paper": "https://doi.org/10.1007/s11214-014-0040-z",
+      "not_duplicate_of": [],
+      "flags": [
+        "sources name it differently: NASA 'Ultraviolet Spectrograph' (used), NSSDC 'Ultraviolet Imaging Spectrograph' (alternate name)"
+      ]
+    },
+    {
+      "instrument": "JunoCam",
+      "source_entries": [
+        "pending_instrument_runs: JunoCam",
+        "instrument_coverage.missing_from_spase: JunoCam"
+      ],
+      "action": "create",
+      "skip_reason": null,
+      "resource_id": "spase://SMWG/Instrument/Juno/JunoCam",
+      "resource_name": "JunoCam",
+      "alternate_names": [],
+      "name_sources": "Sources read 2026-12-29: NASA mission page (https://science.nasa.gov/mission/juno/), Juno team page (https://www.missionjuno.swri.edu/the-team), NSSDC experiment list for 2011-040A. Same name on all three.",
+      "observatory_id": "spase://SMWG/Observatory/Juno",
+      "existence_check": {
+        "clone": "Instrument/Juno/ on author-enrichment-smwg-juno @ 3b81597cf holds only Ephemeris.xml.",
+        "registry": "Heliophysics Instruments API: NOT available (HTTP 502 on every request, 2026-12-29). Checked instead: registry.py lookup --registry-dir on fresh clones (2026-12-29) of the hpde GitHub repositories, 4546 Instrument records. ObservatoryID Juno under SMWG has only Ephemeris; spase://CNES/Observatory/CDPP-AMDA/Juno has Ephemeris, FGM, JADE, JEDI, Models, WAVES. A search of record names under every Observatory for this instrument's acronym and full names found no Juno record. The saved API list of 2026-11-11 (4518 instruments) shows the same Juno records."
+      },
+      "description_paper": "https://doi.org/10.1007/s11214-014-0079-x",
+      "not_duplicate_of": [],
+      "flags": [
+        "outside heliophysics: visible-light images of Jupiter's clouds and moons, and outreach"
+      ]
+    },
+    {
+      "instrument": "SRU",
+      "source_entries": [
+        "pending_instrument_runs: SRU",
+        "instrument_coverage.missing_from_spase: SRU"
+      ],
+      "action": "create",
+      "skip_reason": null,
+      "resource_id": "spase://SMWG/Instrument/Juno/SRU",
+      "resource_name": "Stellar Reference Unit",
+      "alternate_names": [
+        "SRU"
+      ],
+      "name_sources": "Sources read 2026-12-29: NASA mission page (https://science.nasa.gov/mission/juno/), Juno team page (https://www.missionjuno.swri.edu/the-team), NSSDC experiment list for 2011-040A. NASA and NSSDC 'Stellar Reference Unit (SRU)'; team page 'SRU'.",
+      "observatory_id": "spase://SMWG/Observatory/Juno",
+      "existence_check": {
+        "clone": "Instrument/Juno/ on author-enrichment-smwg-juno @ 3b81597cf holds only Ephemeris.xml.",
+        "registry": "Heliophysics Instruments API: NOT available (HTTP 502 on every request, 2026-12-29). Checked instead: registry.py lookup --registry-dir on fresh clones (2026-12-29) of the hpde GitHub repositories, 4546 Instrument records. ObservatoryID Juno under SMWG has only Ephemeris; spase://CNES/Observatory/CDPP-AMDA/Juno has Ephemeris, FGM, JADE, JEDI, Models, WAVES. A search of record names under every Observatory for this instrument's acronym and full names found no Juno record. The saved API list of 2026-11-11 (4518 instruments) shows the same Juno records."
+      },
+      "description_paper": "https://doi.org/10.1007/s11214-017-0345-9",
+      "not_duplicate_of": [],
+      "flags": [
+        "an engineering star camera also used for science",
+        "NSSDC lists Radiation Monitoring Investigation (RMI) separately from SRU, so RMI is not an alternate name here; the description paper is the Radiation Monitoring paper, which covers several instruments"
+      ]
+    }
+  ],
+  "notes": [
+    "Not on the worklist and not created: MAG (FGM), JADE, JEDI and Waves are registered as spase://CNES/Instrument/CDPP-AMDA/Juno/FGM, JADE, JEDI and WAVES. The curator ruled on the November 2026 run that they are not to be created again under SMWG.",
+    "The Advanced Stellar Compass is treated as part of MAG and has no record of its own.",
+    "The Heliophysics Instruments API was down, so its live list has not been compared."
+  ]
+}
