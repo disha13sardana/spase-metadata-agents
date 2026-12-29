@@ -19,7 +19,17 @@ Each agent's full procedure is in `.claude/skills/<agent>/SKILL.md`. To run them
 - Claude Code, run from the root of this repository
 - Python 3 and `curl`
 - A local clone of your fork of the SPASE repository for the Observatory's naming authority, e.g. [hpde/SMWG](https://github.com/hpde/SMWG) or [hpde/NASA](https://github.com/hpde/NASA), up to date and clean. It can live anywhere in your home folder (up to three levels down); the pipeline finds it. If yours are elsewhere, add `export SPASE_CLONES=<folder that holds them>` to `~/.zshrc`.
-- Optional: a free [OpenAlex](https://openalex.org) API key, from [openalex.org/settings/api](https://openalex.org/settings/api). The author finder searches OpenAlex for publications; without a key, the daily allowance is about 100 searches, enough for a mission or two. To use a key, add `export OPENALEX_API_KEY=<your key>` to `~/.zshrc` and open a new Terminal.
+- Two free API keys for the literature searches. Both are optional, but without them a run searches less: OpenAlex allows only about 100 searches a day without a key (a mission or two), and ADS isn't searched at all without a token.
+    1. **OpenAlex:** sign in at [openalex.org](https://openalex.org) and copy your key from [openalex.org/settings/api](https://openalex.org/settings/api).
+    2. **ADS:** sign in at [ui.adsabs.harvard.edu](https://ui.adsabs.harvard.edu) (a free account) and generate a token at [ui.adsabs.harvard.edu/user/settings/token](https://ui.adsabs.harvard.edu/user/settings/token). It allows 5,000 requests a day.
+    3. Add both to `~/.zshrc`, then open a new Terminal:
+
+        ```bash
+        export OPENALEX_API_KEY=<your OpenAlex key>
+        export ADS_API_TOKEN=<your ADS token>
+        ```
+
+    Each run checks for them at the start and says if one is missing. The keys are only ever sent to OpenAlex and ADS, and never written into any file.
 
 ## Running one mission
 

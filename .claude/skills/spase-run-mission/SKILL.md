@@ -14,7 +14,10 @@ Record the time (date) at the start and at the end of each step.
 0. Run:
      python3 .claude/skills/spase-record-writer/scripts/resolve_mission.py $0 --fetch
    Use the record name and the clone it prints for every step below. If it does
-   not say READY, stop and show me what it printed.
+   not say READY, stop and show me what it printed. Also check whether
+   OPENALEX_API_KEY and ADS_API_TOKEN are set (`[ -n "$OPENALEX_API_KEY" ]`,
+   never print their values). If either is missing, say so in one line and go
+   on: the finder then makes fewer OpenAlex searches a day and skips ADS.
 1. Use the spase-author-finder agent on the SPASE Observatory ID. Save its
    output in spase_records/<record name>/.
 2. Use the spase-affiliation-enricher agent on
@@ -40,11 +43,8 @@ decision it cannot make itself, a writer run fails for a reason other than a
 duplicate-person ruling, or validation reports new errors. Never open a pull
 request.
 
-At the end, give:
-- what each step produced, and the branch to open the pull request from
-- what to review first: the finder's paper choice and which literature
-  sources agreed, any low-confidence duplicate rulings, registrar flags, and
-  report-only instruments
-- runtime of each step and in total, and the tokens each agent used where
-  Claude Code reports them
-- a reminder to type /usage for the session's total tokens and cost
+At the end, write the run report exactly as
+`.claude/skills/spase-run-mission/report.md` describes: plain words for a
+curator, the pipeline's terms explained, a short task list of what to check
+before the pull request, runtime and tokens, and the cost with its footnote.
+Remind me to type /usage, and fill in the cost section when I paste it.

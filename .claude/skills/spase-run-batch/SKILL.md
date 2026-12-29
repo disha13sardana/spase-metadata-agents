@@ -42,7 +42,9 @@ The missions run in order, never at the same time: they share the clone.
    no step of this batch made. Record the current mission as stopped first, and
    tell me which missions are left.
 
-3. At the end, give me:
+3. At the end, give me the following, in the plain words that
+   `.claude/skills/spase-run-mission/report.md` asks for (its term table
+   applies here too):
    - one line per mission: record name, done or stopped, the branch to open the
      pull request from (or the step and reason it stopped), and its runtime
    - for the missions that finished, what to review first: the finder's paper
