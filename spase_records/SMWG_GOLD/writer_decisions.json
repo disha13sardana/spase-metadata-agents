@@ -1,0 +1,58 @@
+{
+  "_help": "Duplicate-person rulings for this record, made by the writer agent. links[name] = an existing PersonID when it is the same person; a name in creates is a different person and gets a new record. Empty string means not yet ruled. _rationale says why, _confidence is high or low. To change a ruling, edit it here and re-run the writer.",
+  "_candidates": {
+    "Alan G. Burns": [
+      "Joseph.A.Burns",
+      "Gary.Burns"
+    ],
+    "Sarah Jones": [
+      "Bernard.B.Jones",
+      "W.Linwood.Jones.Jr",
+      "William.H.Jones",
+      "Shaela.I.Jones"
+    ],
+    "David N. Anderson": [
+      "David.J.Anderson",
+      "D.Anderson",
+      "Donald.L.Anderson",
+      "Hugh.R.Anderson"
+    ],
+    "Laila Andersson": [
+      "Bengt-Goran.Andersson"
+    ],
+    "James E. Harvey": [
+      "John.W.Harvey",
+      "Karen.Harvey",
+      "Christopher.C.Harvey",
+      "Peter.R.Harvey"
+    ],
+    "Arthur D. Richmond": [
+      "Robert.G.Richmond"
+    ]
+  },
+  "links": {},
+  "creates": [
+    "Alan G. Burns",
+    "Sarah Jones",
+    "David N. Anderson",
+    "Laila Andersson",
+    "James E. Harvey",
+    "Arthur D. Richmond"
+  ],
+  "_rationale": {
+    "Alan G. Burns": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - surname-only collision. Gary.Burns has a different first name and is at the Australian Antarctic Division, referenced from the WDC Casey and Davis magnetometer records; Joseph.A.Burns is a different first name at Cornell University. The candidate is at NCAR High Altitude Observatory and was GOLD Project Scientist.",
+    "Sarah Jones": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - surname-only collision. The first names all differ (Bernard, W. Linwood, William, Shaela). Shaela.I.Jones is the closest, since she also has a NASA Goddard address, but her record gives a different full name, Catholic University of America, mail code 671 and the email shaela.i.jonesmecholsky@nasa.gov. The candidate is the GOLD Mission Scientist, an ionospheric physicist.",
+    "David N. Anderson": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - balanced evidence, so ruled different by default. For a match: D.Anderson has a compatible initial and is 'formerly at NOAA-SEL', and a GOLD paper (10.1029/2020ja027823) gives the candidate 'NOAA-SEC and CIRES'; SEC is the later name of the same Boulder laboratory. Against, or missing: the record is a legacy stub (in the registry since 2008, titled 'Mr.') with no full first name, middle initial, email, ORCID or dates, and no record references it, so nothing confirms who it is. The others are clearly different: David.J.Anderson has another middle initial and is at the University of Michigan; Donald.L.Anderson and Hugh.R.Anderson have other first names. A curator who knows D.Anderson can change this to a link.",
+    "Laila Andersson": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - surname-only collision. Bengt-Goran.Andersson has a different first name and is at Johns Hopkins University; the candidate is at LASP, University of Colorado Boulder.",
+    "James E. Harvey": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - surname-only collision. The first names all differ (John W., Karen, Christopher C., Peter R.), as do the institutions: National Solar Observatory (two), CESR Toulouse and UC Berkeley. The candidate is an optics researcher at the University of Central Florida.",
+    "Arthur D. Richmond": "DIFFERENT PEOPLE (agent decision, 2026-12-29) - surname-only collision. Robert.G.Richmond has different first and middle names and is at NASA Johnson Space Center; the candidate has been at NCAR High Altitude Observatory since 1972 according to his ORCID record."
+  },
+  "_confidence": {
+    "Alan G. Burns": "high",
+    "Sarah Jones": "high",
+    "David N. Anderson": "low",
+    "Laila Andersson": "high",
+    "James E. Harvey": "high",
+    "Arthur D. Richmond": "high"
+  }
+}
